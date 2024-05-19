@@ -18,8 +18,8 @@ _https://joric.github.io/supraland screenshot, 2024-05-19_
 
 ### Assets
 
-The base map for Six Inches Under is DLC2_Complete.umap, it includes all other submaps internally (look for "LevelTransform" keys).
-The base map size is also included in this umap (look for "MapWorldSize").
+The base map for Six Inches Under is `DLC2_Complete.umap`, it includes all other submaps internally (look for `LevelTransform` keys).
+The base map size is also included in this umap (look for `MapWorldSize`).
 
 Supraland Crash doesn't have a map in resources so it was captured in the game engine (not by me) in 2048x2048
 ([raw_image](https://github.com/SupraGamesCommunity/map-slc/blob/11dc702ece83254fe1de1a567c3c3b890147f95d/img/map.jpg)) 
