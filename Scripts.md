@@ -34,7 +34,7 @@ I've checked the map around some of the notable landing points, there's nothing 
 My guess is jump pads show a parabola curve in editor so you can adjust the landing point visually
 (varying velocity parameters of the pad) but there's no explicit target ([confirmed by DavidM](https://discord.com/channels/411867412045103104/569634940329787452/1241398379754426439)).
 
-Having a velocity and a direction combined as (vx, vy, vz) you can launch a projectile using a fixed timestep:
+Having a velocity and a direction combined as (vx, vy, vz) you can launch a projectile using fixed timestep:
 
 ```js
 // vx - no change
