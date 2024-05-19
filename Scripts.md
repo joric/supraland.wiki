@@ -1,4 +1,4 @@
-## supraland-parser
+## supraland-parser.py
 
 This is based on [UE4Parse](https://github.com/MinshuG/pyUE4Parse.git) json output format.
 Current version is pyUE4Parse commit `90e309b`.
@@ -213,7 +213,7 @@ They are initialized in pipe system builders, `PipeSystemBuilder_C` (not support
 * Lift1_C - vertical lifts
 * Coin_C - there's no "coin stash" entity, but there are "LotsOfCoinsX_C" classes with X varying from 5 to 200.
 
-## gentiles
+## gentiles.py
 
 Originally "GENERATE SLIPPY MAP TILES" by Jeff Thompson and Dan Davis. I've added jpeg support and 0 scale level support.
 
