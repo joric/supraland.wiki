@@ -5,9 +5,9 @@ Current version is pyUE4Parse commit 90e309b.
 
 ### How to run
 
-* Install UE4Parse module: pip install git+https://github.com/joric/pyUE4Parse.git
-* Install dependencies: pip install mathutils aes
-* Run 'run.cmd', follow instructions there.
+* Install UE4Parse module: `pip install git+https://github.com/joric/pyUE4Parse.git`
+* Install dependencies: `pip install mathutils aes`
+* Run `run.cmd`, follow instructions there.
 
 ### Images
 
