@@ -1,7 +1,7 @@
 ## supraland-parser
 
 This is based on [UE4Parse](https://github.com/MinshuG/pyUE4Parse.git) json output format.
-Current version is pyUE4Parse commit 90e309b.
+Current version is pyUE4Parse commit `90e309b`.
 
 * Scripts directory: https://github.com/joric/supraland/tree/main/scripts
 * Base script: https://github.com/joric/supraland/blob/main/scripts/supraland_parser.py
