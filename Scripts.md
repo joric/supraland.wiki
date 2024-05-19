@@ -199,7 +199,7 @@ They are initialized in pipe system builders, `PipeSystemBuilder_C` (not support
 
 ## gentiles
 
-Originally GENERATE SLIPPY MAP TILES by Jeff Thompson and Dan Davis. I've added jpeg support and 0 scale level support so it's fully automated now.
+Originally GENERATE SLIPPY MAP TILES by Jeff Thompson and Dan Davis. I've added jpeg support and 0 scale level support.
 
 * Script path: https://github.com/joric/supraland/blob/main/scripts/gentiles.py
 
