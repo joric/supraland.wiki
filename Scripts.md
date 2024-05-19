@@ -13,7 +13,7 @@ Current version is pyUE4Parse commit `90e309b`.
 * Install dependencies: `pip install mathutils aes`
 * Run `run.cmd`, follow onscreen instructions.
 
-Note that you have to export levels first, they are large (100+ mb) json files, stored in %temp% directory. Script uses them to export a smaller marker json files (about 300k) that can be used for the interactive map.
+Note that you have to export levels first, they are large (100+ mb) json files, stored in %temp% directory. Script uses them to export a smaller marker json files (about 300k) that can be used in the interactive map.
 
 ### Textures
 
