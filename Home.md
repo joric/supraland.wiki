@@ -24,5 +24,5 @@ This project uses some code and media files from [Supra Community](https://githu
 ### References
 
 * https://github.com/supragamescommunity
-* https://github.com/joric/supraland
+* http://www.david-m.org
 
