@@ -1,4 +1,4 @@
-Welcome to the supraland wiki!
+Welcome to the Joric's Supraland wiki!
 
 * Supraland discord: https://discord.gg/6mXjtS8sQB
 * Articles in reading order: [[Scripts]], [[Experiments]]
