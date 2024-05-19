@@ -13,8 +13,6 @@ Current version is pyUE4Parse commit 90e309b.
 
 ### Assets
 
-FModel did not work for large maps, so I ended up using a wonderful [UE4Parse](https://github.com/MinshuG/pyUE4Parse) Python library by MountainFlash.
-
 The base map for Six Inches Under is DLC2_Complete.umap, it includes all other submaps internally (look for "LevelTransform" keys).
 The base map size is also included in this umap (look for "MapWorldSize").
 
