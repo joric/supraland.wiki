@@ -206,8 +206,8 @@ Originally GENERATE SLIPPY MAP TILES by Jeff Thompson and Dan Davis.
 I've added jpeg support and 0 scale level support so it's fully automated now.
 
 You can use lossless compression for the selected levels, see [viva-games cmd](https://github.com/joric/viva-games/blob/main/scripts/rebuild.cmd).
-I personally don't want lossless compression for this map, 4-5 megs is big enough.
-I use default compression level by default, you can try `im.save(..., quality=95)`.
+I personally don't want lossless compression for this map, 5 megs is big enough.
+I use default pillow jpeg compression level, you can try `im.save(..., quality=95)`.
 
 The base map for Six Inches Under is `DLC2_Complete.umap`, it includes all other submaps internally (look for `LevelTransform` keys).
 The base map size is also included in this umap (look for `MapWorldSize`).
