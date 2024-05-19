@@ -2,11 +2,14 @@ Welcome to the Joric's Supraland wiki!
 
 * Supraland discord: https://discord.gg/6mXjtS8sQB
 * Articles in reading order: [[Scripts]], [[Experiments]]
-
-### Interactive maps
-
-* Joric's supraland: https://joric.github.io/supraland
+* Joric's supraland: https://joric.github.io/supraland (features Supraland, Supraland Crash and Supraland Six Inches Under)
 * Experimental 3d map: https://joric.github.io/supraland/3d
+
+### Community maps
+
+* Supraland: https://supragamescommunity.github.io/map-sl
+* Supraland Crash: https://supragamescommunity.github.io/map-slc
+* Supraland Six Inches Under: https://supragamescommunity.github.io/map-siu
 
 ### Images
 
