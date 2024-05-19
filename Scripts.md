@@ -205,7 +205,7 @@ Originally GENERATE SLIPPY MAP TILES by Jeff Thompson and Dan Davis.
 
 I've added jpeg support and 0 scale level support so it's fully automated now.
 
-You can use lossless compression for the selected levels, see https://github.com/joric/viva-games/blob/main/scripts/rebuild.cmd.
+You can use lossless compression for the selected levels, see [viva-games](https://github.com/joric/viva-games/blob/main/scripts/rebuild.cmd).
 I personally don't feel like I need lossless compression for this map, 4-5 megs is big enough.
 I use default compression level by default, you can try `tile.save(tile_path, quality=95)`.
 
