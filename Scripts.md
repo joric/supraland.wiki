@@ -1,5 +1,5 @@
 This is based on [UE4Parse](https://github.com/MinshuG/pyUE4Parse.git) json output format.
-Current version is pyUE4Parse commit 90e309b.
+Current version is pyUE4Parse commit `90e309b`.
 
 The main script is https://github.com/joric/supraland/blob/main/scripts/supraland_parser.py
 
