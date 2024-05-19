@@ -8,7 +8,7 @@ Articles in reading order: [[Scripts]], [[Experiments]].
 
 ### Disclaimer
 
-This project uses small portions of code and some media files (mostly copyrighted by Supraland franchise) from [Supra Community](https://github.com/supragamescommunity). I don't mind if parts or the entire project will be eventually reused by community or anyone else, so all my work is released into public domain. I don't mind helping anyone, but I mostly don't have time for the community work. The project name "Joric's Supraland" was chosen merely to avoid confusion between different projects.
+This project uses small portions of code and some media files (mostly copyrighted by Supraland franchise) from [Supra Community](https://github.com/supragamescommunity). The project name "Joric's Supraland" was chosen merely to avoid confusion between different projects. I don't mind if parts or the entire project will be eventually reused by community or anyone else, so all my work is released into public domain. I don't mind helping anyone, but I mostly don't have time for the community work. 
 
 ### Images
 
