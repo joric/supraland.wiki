@@ -12,7 +12,5 @@ _https://joric.github.io/supraland as of 2024-05-19_
 ### References
 
 * https://github.com/supragamescommunity
-* https://github.com/MinshuG/pyUE4Parse
-* https://github.com/Leaflet/Leaflet
-* https://github.com/joric/viva-games
+* https://github.com/joric/supraland
 
