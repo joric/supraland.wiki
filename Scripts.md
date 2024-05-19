@@ -154,7 +154,7 @@ TODO: Investigate `Jumppad92` and `Jumppad21_2`, why they pointed down.
 
 ### Pipes
 
-Pipe teleports use `PipesystemNew_C` and PipesystemNewDLC_C classes.
+Pipe teleports use `PipesystemNew_C` and `PipesystemNewDLC_C` classes.
 Example (PipeCap11 and Secret_TeleportPipe1 are the ends of the pipe):
 
 ```json
