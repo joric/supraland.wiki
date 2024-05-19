@@ -45,7 +45,7 @@ y += vy * dt;
 z += vz * dt;
 ```
 
-Mass doesn't affect the trajectory, but g needs altering, probably because of the crazy scaling (the player is 0.2mm or so and the huge kid is like 20cm). Something like g * 95 works. It's also impossible to guess where the projectile lands without a collision geometry. Building a heightmap out of
+Mass doesn't affect the trajectory, but g (~9.8) needs altering, probably because of the crazy scaling (the player is 0.2mm or so and the huge kid is like 20cm). Something like g * 95 works. It's also impossible to guess where the projectile lands without a collision geometry. Building a heightmap out of
 all the markers could help.
 
 Properties are:
