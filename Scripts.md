@@ -30,9 +30,22 @@ Properties for all STU areas (i.e. names/transforms) are stored in the base area
 
 ### Jumppads
 
-I've checked the map around some of the notable landing points, there's nothing indicating target points at all.
+I've checked the map around some of the notable landing points, there's nothing indicating target points.
 My guess is jump pads show a parabola curve in editor so you can adjust the landing point visually
-(varying velocity parameters of the pad) but there's no explicit target.
+(varying velocity parameters of the pad) but there's no explicit target (confirmed by DavidM).
+
+Having a velocity and a direction you can launch a projectile using a fixed timestep:
+
+```js
+// vx - no change
+// vy - no change
+vz -= g * dt
+x += vx * dt;
+y += vy * dt;
+z += vz * dt;
+```
+
+Mass doesn't affect the trajectory, but g needs altering, probably because of the crazy scaling (the player is 0.2mm or so and the huge kid is like 20cm). Something like g * 95 works.
 
 Properties are:
 
