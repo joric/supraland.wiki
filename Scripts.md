@@ -199,11 +199,9 @@ They are initialized in pipe system builders, `PipeSystemBuilder_C` (not support
 
 ## gentiles
 
-Originally GENERATE SLIPPY MAP TILES by Jeff Thompson and Dan Davis.
+Originally GENERATE SLIPPY MAP TILES by Jeff Thompson and Dan Davis. I've added jpeg support and 0 scale level support so it's fully automated now.
 
 * Script path: https://github.com/joric/supraland/blob/main/scripts/gentiles.py
-
-I've added jpeg support and 0 scale level support so it's fully automated now.
 
 You can use lossless compression for the selected levels, see [viva-games cmd](https://github.com/joric/viva-games/blob/main/scripts/rebuild.cmd).
 I personally don't want lossless compression for this map, 5 megs is big enough.
