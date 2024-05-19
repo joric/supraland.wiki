@@ -207,7 +207,7 @@ I've added jpeg support and 0 scale level support so it's fully automated now.
 
 You can use lossless compression for the selected levels, see [viva-games cmd](https://github.com/joric/viva-games/blob/main/scripts/rebuild.cmd).
 I personally don't feel like I need lossless compression for this map, 4-5 megs is big enough.
-I use default compression level by default, you can try `tile.save(tile_path, quality=95)`.
+I use default compression level by default, you can try `tile.save(..., quality=95)`.
 
 The base map for Six Inches Under is `DLC2_Complete.umap`, it includes all other submaps internally (look for `LevelTransform` keys).
 The base map size is also included in this umap (look for `MapWorldSize`).
