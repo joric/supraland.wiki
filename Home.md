@@ -12,7 +12,7 @@ Welcome to the Joric's Supraland wiki!
 
 ![image](https://github.com/joric/supraland/assets/852547/8962180b-826d-4a48-879e-a0df5798b821)
 
-_https://joric.github.io/supraland as of 2024-05-19_
+_https://joric.github.io/supraland screenshot, 2024-05-19_
 
 ### References
 
