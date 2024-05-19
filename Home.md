@@ -1,6 +1,6 @@
 Welcome to the supraland wiki!
 
-Articles in reading order: [[Scripts]]
+Articles in reading order: [[Scripts]], [[3d]]
 
 **New!** Experimental 3d map with maptalks:
 
