@@ -2,7 +2,7 @@
 
 **New!** Experimental 3d map with maptalks (https://github.com/maptalks/maptalks.js):
 
-* Sources: https://github.com/joric/supraland/3d
+* Project directory: https://github.com/joric/supraland/3d
 * Live version: https://joric.github.io/supraland/3d
 
 <details>
