@@ -12,7 +12,7 @@ This project uses some code and media files from [Supra Community](https://githu
 
 ### Screenshots
 
-![image](https://github.com/joric/supraland/assets/852547/67da349a-7690-4613-a701-d25b31e08477)
+![jorics_supraland_screenshot](https://github.com/joric/supraland/assets/852547/dbe3bf35-bd5a-4f74-aff8-94ee974174fd)
 
 _https://joric.github.io/supraland screenshot, 2024-05-19_
 
