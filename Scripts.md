@@ -3,6 +3,12 @@
 This is based on [UE4Parse](https://github.com/MinshuG/pyUE4Parse.git) json output format.
 Current version is pyUE4Parse commit 90e309b.
 
+### How to run
+
+* Install UE4Parse module: pip install git+https://github.com/joric/pyUE4Parse.git
+* Install dependencies: pip install mathutils aes
+* Run 'run.cmd', follow instructions there.
+
 ### Images
 
 You can just export everything in FModel, right click on Materials, "Save Folder's Packages Textures".
@@ -191,3 +197,5 @@ They are initialized in pipe system builders, `PipeSystemBuilder_C` (not support
 
 * https://github.com/joric/supraland
 * https://github.com/MinshuG/pyUE4Parse
+* https://github.com/MinshuG/pyUE4Parse/issues/9 about outer nodes
+* https://github.com/MinshuG/pyUE4Parse/issues/20 about python 3.12
