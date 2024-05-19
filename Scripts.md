@@ -1,3 +1,5 @@
+## supraland-parser
+
 This is based on [UE4Parse](https://github.com/MinshuG/pyUE4Parse.git) json output format.
 Current version is pyUE4Parse commit 90e309b.
 
@@ -195,9 +197,28 @@ They are initialized in pipe system builders, `PipeSystemBuilder_C` (not support
 * Lift1_C - vertical lifts
 * Coin_C - note there's no such entity as "coin stash", only small/big coins and chest spawns
 
+## gentiles
+
+Originally GENERATE SLIPPY MAP TILES by Jeff Thompson and Dan Davis
+
+* Script path: https://github.com/joric/supraland/blob/main/scripts/gentiles.py
+
+I've added jpeg support and 0 scale level support so it's fully automated now.
+
+You can use png partially, for the selected levels (as in https://github.com/joric/viva-games):
+
+```sh
+python gentiles.py -t jpg -w 512 output.png 1-5 ../tiles
+python gentiles.py -t png -w 512 output.png 6 ../tiles
+```
+
+I personally don't feel like I need lossless compression for this map, 4-5 megs is big enough.
+I use default compression level by default, you can try `tile.save(tile_path, quality=95)`.
+
 ### References
 
 * https://github.com/joric/supraland
 * https://github.com/MinshuG/pyUE4Parse
 * https://github.com/MinshuG/pyUE4Parse/issues/9 about outer nodes
 * https://github.com/MinshuG/pyUE4Parse/issues/20 about python 3.12
+* https://github.com/joric/viva-games
