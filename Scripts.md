@@ -197,7 +197,7 @@ They are initialized in pipe system builders, `PipeSystemBuilder_C` (not support
 * TriggerVolume_C - many of them, multi-purpose
 * MinecraftBrick_C - exports HitsToBreak, bObsidian. Need to export/support BrickType.
 * Lift1_C - vertical lifts
-* Coin_C - note there's no such entity as "coin stash", only small/big coins and chest spawns
+* Coin_C - there's no "coin stash" entity, but there are "LotsOfCoinsX_C" classes with X varying from 5 to 200.
 
 ## gentiles
 
