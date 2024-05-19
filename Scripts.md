@@ -13,7 +13,7 @@ Current version is pyUE4Parse commit 90e309b.
 
 ### Textures
 
-You export all images in FModel, right click on Materials, "Save Folder's Packages Textures".
+Script exports some maps, you also can export all images in FModel, right click on Materials, "Save Folder's Packages Textures".
 
 * SupralandSIU/Content/Materials/HUDItems.
 * SupralandSIU/Content/Blueprints/PlayerMap/Textures
