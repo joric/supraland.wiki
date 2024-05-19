@@ -28,9 +28,9 @@ like [Upscayl](https://upscayl.github.io) but it's quite slow and the size will 
 
 ### Community maps
 
-* Supraland: https://supragamescommunity.github.io/map-sl
-* Supraland Crash: https://supragamescommunity.github.io/map-slc
-* Supraland Six Inches Under: https://supragamescommunity.github.io/map-siu
+* https://supragamescommunity.github.io/map-sl (Supraland)
+* https://supragamescommunity.github.io/map-slc (Supraland Crash)
+* https://supragamescommunity.github.io/map-siu (Supraland Six Inches Under)
 
 ### References
 
