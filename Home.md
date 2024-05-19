@@ -1,13 +1,12 @@
 Welcome to the Joric's Supraland wiki!
 
-**New!** Experimental 3d map: https://joric.github.io/supraland/3d
-
 * Wiki articles in reading order: [[Scripts]], [[Experiments]].
 * Supraland discord: https://discord.gg/6mXjtS8sQB
 
-### Interactive map
+### Maps
 
-* https://joric.github.io/supraland
+* Interactive map: https://joric.github.io/supraland
+* **New!** Experimental 3d map: https://joric.github.io/supraland/3d
 
 ### Disclaimer
 
