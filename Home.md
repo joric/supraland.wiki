@@ -1,7 +1,8 @@
 Welcome to the Joric's Supraland wiki!
 
+Articles in reading order: [[Scripts]], [[Experiments]].
+
 * Supraland discord: https://discord.gg/6mXjtS8sQB
-* Articles in reading order: [[Scripts]], [[Experiments]]
 * Joric's supraland: https://joric.github.io/supraland (features Supraland, Supraland Crash and Supraland Six Inches Under)
 * Experimental 3d map: https://joric.github.io/supraland/3d
 
