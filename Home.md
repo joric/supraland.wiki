@@ -16,12 +16,6 @@ This project uses some code and media files from [Supra Community](https://githu
 
 _https://joric.github.io/supraland screenshot, 2024-05-19_
 
-### Community maps
-
-* Supraland: https://supragamescommunity.github.io/map-sl
-* Supraland Crash: https://supragamescommunity.github.io/map-slc
-* Supraland Six Inches Under: https://supragamescommunity.github.io/map-siu
-
 ### Assets
 
 The base map for Six Inches Under is DLC2_Complete.umap, it includes all other submaps internally (look for "LevelTransform" keys).
@@ -31,6 +25,12 @@ Supraland Crash doesn't have a map in resources so it was captured in the game e
 ([raw_image](https://github.com/SupraGamesCommunity/map-slc/blob/11dc702ece83254fe1de1a567c3c3b890147f95d/img/map.jpg)) 
 and then upscaled to 8192x8192. It's probably possible to upscale other maps as well, say to 32768x32768 (4x) with something
 like [Upscayl](https://upscayl.github.io) but it's quite slow and the size will be 16x (~256 megs for 3 maps).
+
+### Community maps
+
+* Supraland: https://supragamescommunity.github.io/map-sl
+* Supraland Crash: https://supragamescommunity.github.io/map-slc
+* Supraland Six Inches Under: https://supragamescommunity.github.io/map-siu
 
 ### References
 
