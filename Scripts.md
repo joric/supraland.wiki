@@ -204,7 +204,7 @@ Originally GENERATE SLIPPY MAP TILES by Jeff Thompson and Dan Davis. I've added 
 * Script path: https://github.com/joric/supraland/blob/main/scripts/gentiles.py
 
 You can use lossless compression for the selected levels, see [viva-games cmd](https://github.com/joric/viva-games/blob/main/scripts/rebuild.cmd).
-I personally don't want lossless compression for this map, 5 megs is big enough.
+I personally don't want lossless compression for this map, 5-8 megs is big enough.
 I use default pillow jpeg compression level, you can try `im.save(..., quality=95)`.
 
 The base map for Six Inches Under is `DLC2_Complete.umap`, it includes all other submaps internally (look for `LevelTransform` keys).
