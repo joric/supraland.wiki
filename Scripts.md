@@ -215,6 +215,14 @@ python gentiles.py -t png -w 512 output.png 6 ../tiles
 I personally don't feel like I need lossless compression for this map, 4-5 megs is big enough.
 I use default compression level by default, you can try `tile.save(tile_path, quality=95)`.
 
+The base map for Six Inches Under is `DLC2_Complete.umap`, it includes all other submaps internally (look for `LevelTransform` keys).
+The base map size is also included in this umap (look for `MapWorldSize`).
+
+Supraland Crash doesn't have a map in resources so it was captured in the game engine (not by me) in 2048x2048
+([raw_image](https://github.com/SupraGamesCommunity/map-slc/blob/11dc702ece83254fe1de1a567c3c3b890147f95d/img/map.jpg)) 
+and then upscaled to 8192x8192. It's probably possible to upscale other maps as well, say to 32768x32768 (4x) with something
+like [Upscayl](https://upscayl.github.io) but it's quite slow and the size will be 16x (~256 megs for 3 maps).
+
 ### References
 
 * https://github.com/joric/supraland
