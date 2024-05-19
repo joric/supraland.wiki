@@ -8,7 +8,7 @@ Articles in reading order: [[Scripts]], [[Experiments]].
 
 ### Disclaimer
 
-This project uses some code and media files from [Supra Community](https://github.com/supragamescommunity). Most of the media content is copyrighted by [David Münnich](http://www.david-m.org/). I've developed scripts to import data from the original game and fixed some bugs. I don't mind if it will be eventually reused by community or anyone else, so it is released into public domain. The project name [Joric's Supraland](https://github.com/joric/supraland) was chosen merely to avoid confusion between different projects. I don't mind helping anyone, I just don't have the time for the community work.
+This project uses some code and media files from [Supra Community](https://github.com/supragamescommunity). Most of the media content is copyrighted by [David Münnich](http://www.david-m.org/). I've developed scripts to import data from the original game and fixed some bugs. I don't mind if it will be eventually reused by community or anyone else, so all my work is released into public domain. The project name [Joric's Supraland](https://github.com/joric/supraland) is merely to avoid confusion between different projects. I don't mind helping anyone, I just don't have the time for the community work.
 
 ### Images
 
