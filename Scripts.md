@@ -23,7 +23,7 @@ Supraland Crash doesn't have a map in resources so it was captured in the game e
 and then upscaled to 8192x8192. It's probably possible to upscale other maps as well, say to 32768x32768 (4x) with something
 like [Upscayl](https://upscayl.github.io) but it's quite slow and the size will be 16x (~256 megs for 3 maps).
 
-You can just export everything in FModel, right click on Materials, "Save Folder's Packages Textures".
+You export all images in FModel, right click on Materials, "Save Folder's Packages Textures".
 
 * SupralandSIU/Content/Materials/HUDItems.
 * SupralandSIU/Content/Blueprints/PlayerMap/Textures
