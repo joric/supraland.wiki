@@ -5,7 +5,7 @@ Welcome to the Joric's Supraland wiki!
 
 ### Maps
 
-* Live map: https://joric.github.io/supraland (features 3 games)
+* Base map: https://joric.github.io/supraland (features 3 games)
 * **New!** Experimental 3d map: https://joric.github.io/supraland/3d
 
 ### Disclaimer
