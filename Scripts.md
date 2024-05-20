@@ -3,9 +3,8 @@
 This is based on [UE4Parse](https://github.com/MinshuG/pyUE4Parse.git) json output format.
 Current version is pyUE4Parse commit `90e309b`.
 
-* Scripts directory: https://github.com/joric/supraland/tree/main/scripts
-* Base script: https://github.com/joric/supraland/blob/main/scripts/supraland_parser.py
-* Script Launcher: https://github.com/joric/supraland/tree/main/scripts/run.cmd
+* Current version: https://github.com/joric/supraland/blob/main/scripts/supraland_parser.py
+* Launcher: https://github.com/joric/supraland/tree/main/scripts/run.cmd
 
 ### How to run
 
@@ -217,7 +216,7 @@ They are initialized in pipe system builders, `PipeSystemBuilder_C` (not support
 
 Originally "GENERATE SLIPPY MAP TILES" by Jeff Thompson and Dan Davis. I've added jpeg support and 0 scale level support.
 
-* Script path: https://github.com/joric/supraland/blob/main/scripts/gentiles.py
+* Current version: https://github.com/joric/supraland/blob/main/scripts/gentiles.py
 
 You can use lossless compression for the selected levels, see [viva-games cmd](https://github.com/joric/viva-games/blob/main/scripts/rebuild.cmd).
 I personally don't want lossless compression for this map, 5-8 megs is big enough.
