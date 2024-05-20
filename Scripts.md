@@ -32,7 +32,7 @@ Properties for all STU areas (i.e. names/transforms) are stored in the base area
 
 I've checked the map around some of the notable landing points, there's nothing indicating target points.
 My guess is jump pads show a parabola curve in editor so you can adjust the landing point visually
-(varying velocity parameters of the pad) but there's no explicit target ([confirmed by David Münnich](https://discord.com/channels/411867412045103104/569634940329787452/1241398379754426439)).
+(varying velocity parameters of the pad) but there's no explicit target ([confirmed](https://discord.com/channels/411867412045103104/569634940329787452/1241398379754426439)).
 
 Having a velocity and a direction combined as (vx, vy, vz) you can launch a projectile using fixed timestep:
 
@@ -45,7 +45,7 @@ y += vy * dt;
 z += vz * dt;
 ```
 
-Mass doesn't affect the trajectory, but g (~9.8) needs altering, probably because of the crazy scaling (the player is 0.2mm or so and the huge kid is like 20cm). Something like g * 95 works. It's also impossible to guess where the projectile lands without a collision geometry. Building a heightmap out of
+Mass doesn't affect the trajectory, but g (~9.8) needs altering, probably because of the [crazy scaling](https://discord.com/channels/411867412045103104/569634940329787452/1009919437681459271) (the player is 0.2mm or so and the huge kid is like 20cm). Something like g * 95 works. It's also impossible to guess where the projectile lands without a collision geometry. Building a heightmap out of
 all the markers could help.
 
 Properties are:
