@@ -73,8 +73,7 @@ Properties are:
 You can get proper launcher direction from its matrix (column 3).
 Some jumppads don't have compound velocity, oddly Jumppad63/Supraland doesn't have any velocity at all (must be default).
 
-Not sure how red and blue launchers are different, it's not about controls.
-The first Supraland launchpad right after the village gates is blue but doesn't allow strafing.
+Not sure how red and blue launchers are different. From the game: _Orange jumppads take mid air control from you, blue ones let you steer, jump or stomp._ The first Supraland launchpad right after the village gates is blue but doesn't allow strafing.
 
 This is red one and blue one accordingly:
 
