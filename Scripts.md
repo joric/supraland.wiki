@@ -22,7 +22,7 @@ Script exports some maps, you also can export all images in FModel, right click 
 * SupralandSIU/Content/Blueprints/PlayerMap/Textures
 * SupralandSIU/Content/Blueprints/Levelobjects
 
-### Transforms
+### Areas
 
 SIU introduces areas, each area has its own world matrix. you have to transform objects accordingly.
 Properties for all STU areas (i.e. names/transforms) are stored in the base area, DLC2_Complete.
