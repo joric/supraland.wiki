@@ -9,7 +9,7 @@ There are two mechanics, the legacy stuff uses a 3d velocity, the newer ones a d
 * Velocity (Vector) - used if exists, else RelativeVelocity is used. Also apparently needs AllowStomp set to false.
 * RelativeVelocity (Scalar) - used when Velocity is not set.
 * DisableMovementInAir (Bool) - disables steering. Sets jumppad to blue, if false.
-* AllowStomp (Bool) - allows stomping. Sets jumppad to blue, if troe.
+* AllowStomp (Bool) - allows stomping. Sets jumppad to blue, if true.
 * AllowTranslocator (Bool)
 * CenterActor (Bool) 
 * PreviewPathTime (Float) 
