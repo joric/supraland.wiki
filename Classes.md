@@ -1,8 +1,8 @@
 This is the list of the original Supraland classes from UE4 data files. Also see [[Scripts]].
 
-### Jumppads
+## Jumppads
 
-#### Jumppad_C
+### Jumppad_C
 
 Property             | Type    | Description
 ---------------------|:-------:|------------
@@ -18,11 +18,11 @@ Is Activated?        | bool    |
 
 Historically there are a few types, the legacy stuff uses a 3d velocity, the newer ones a direction and velocity ([discord](https://discord.com/channels/411867412045103104/569634940329787452/1241407899436322876)).
 
-##### Red and blue jumppads
+#### Red and blue jumppads
 
 From the game: _Orange jumppads take mid air control from you, blue ones let you steer, jump or stomp._ The first Supraland launchpad right after the village gates is blue because it has AllowStomp=True but it doesn't allow steering. Apparently, either setting is enough to turn jumppad blue, doesn't matter if it's AllowStomp=True or DisableMovementInAir=False.
 
-##### Jumppad target
+#### Jumppad target
 
 I've checked the map around some of the notable landing points, there's nothing indicating target points.
 My guess is jump pads show a parabola curve in editor so you can adjust the landing point visually
@@ -149,11 +149,11 @@ For now it seems that the only property reliably indicating legacy pad is `Allow
 
 TODO: Investigate `Jumppad92` and `Jumppad21_2`, why they pointed down.
 
-### Pipes
+## Pipes
 
 Pipe teleports use `PipesystemNew_C` and `PipesystemNewDLC_C` classes.
 
-#### PipesystemNew_C
+### PipesystemNew_C
 
 Example (PipeCap11 and Secret_TeleportPipe1 are the ends of the pipe):
 
@@ -173,7 +173,7 @@ Example (PipeCap11 and Secret_TeleportPipe1 are the ends of the pipe):
     }
 ```
 
-#### PipesystemNewDLC_C
+### PipesystemNewDLC_C
 
 "OtherPipe" may be substituted with "otherPipeInOtherLevel", e.g.
 
@@ -189,25 +189,25 @@ Example (PipeCap11 and Secret_TeleportPipe1 are the ends of the pipe):
     }
 ```
 
-#### PipeSystemBuilder_C
+### PipeSystemBuilder_C
 
 Some pipes (e.g. "NODE_AddChildActorComponent-1_PipesystemNewDLC_C_CAT_3" do not have "other pipe")
 They are initialized in pipe system builders, `PipeSystemBuilder_C` (not supported yet).
 
-### Misc
+## Misc
 
-#### TriggerVolume_C
+### TriggerVolume_C
 
 Many of them, multi-purpose
 
-#### MinecraftBrick_C 
+### MinecraftBrick_C 
 
 Exports HitsToBreak, bObsidian. Need to export/support BrickType.
 
-#### Lift1_C
+### Lift1_C
 
 Vertical lifts
 
-#### Coin_C
+### Coin_C
 
 There's no "coin stash" entity, but there are "LotsOfCoinsX_C" classes with X varying from 5 to 200.
