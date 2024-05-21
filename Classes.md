@@ -8,15 +8,17 @@ Historically there are a few types, the legacy stuff uses a 3d velocity, the new
 
 Jumppad_C properties:
 
-* "Velocity" (vector) - used if exists, else RelativeVelocity is used. Also apparently requires AllowStomp=false.
-* "RelativeVelocity" (float) - used when Velocity is not set.
-* "DisableMovementInAir" (bool) - disables steering. Sets jumppad to blue, if false.
-* "AllowStomp" (bool) - allows stomping. Sets jumppad to blue, if true.
-* "AllowTranslocator" (bool)
-* "CenterActor" (bool) 
-* "PreviewPathTime" (float) 
-* "PreviewPath" (bool)
-* "Is Activated?" (bool)
+Property             | Type    | Description
+---------------------|:-------:|------------
+RelativeVelocity     | float   | used when Velocity is not set
+Velocity             | vector3 | used if exists, else RelativeVelocity is used. Also apparently requires AllowStomp=false.
+DisableMovementInAir | bool    | disables steering. Sets jumppad to blue, if false.
+AllowStomp           | bool    | allows stomping. Sets jumppad to blue, if true.
+AllowTranslocator    | bool    |
+CenterActor          | bool    |
+PreviewPathTime      | float   |
+PreviewPath          | bool    | 
+Is Activated?        | bool    |
 
 From the game: _Orange jumppads take mid air control from you, blue ones let you steer, jump or stomp._ The first Supraland launchpad right after the village gates is blue because it has AllowStomp=True but it doesn't allow steering. Apparently, either setting is enough to turn jumppad blue, doesn't matter if it's AllowStomp=True or DisableMovementInAir=False.
 
