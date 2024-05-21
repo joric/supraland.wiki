@@ -3,15 +3,15 @@ This is the list of the original Supraland classes, as used in UE4. Also see [[S
 ### Jumppads
 
 #### Jumppad_C
- 
+
+* RelativeVelocity (Scalar) - used when Velocity is not set. Also apparently needs AllowStomp=true.
+* Velocity (Vector) - used if exists and AllowStomp is false. 
+* DisableMovementInAir (Bool) - disables steering
 * AllowStomp (Bool) - allows stomping
 * AllowTranslocator (Bool)
 * CenterActor (Bool) 
 * PreviewPathTime (Float) 
 * Is Activated? (Bool)
-* DisableMovementInAir (Bool) - disables steering
-* RelativeVelocity (Scalar) - used when Velocity is not set. Also apparently needs AllowStomp=true.
-* Velocity (Vector) - used if exists and AllowStomp is false.
 
 For jumppad to be blue it needs AllowStomp=True or DisableMovementInAir=False.
 From the game: _Orange jumppads take mid air control from you, blue ones let you steer, jump or stomp._ The first Supraland launchpad right after the village gates is blue because it has AllowStomp=True but it doesn't allow steering.
