@@ -12,12 +12,12 @@ This project uses portions of code and data files from [Supra Community](https:/
 ### Images
 
 ![jorics_supraland](https://github.com/joric/supraland/assets/852547/32d29121-16ba-4aee-bbc9-cc15a822ede1)
-<br>_2024-05-19, https://joric.github.io/supraland screenshot_
+<br>_2024-05-19 https://joric.github.io/supraland screenshot_
 
 ### Video
 
 [![video joric's supraland 3d alpha version](https://img.youtube.com/vi/7fkqMHoESr8/hqdefault.jpg)](https://youtu.be/7fkqMHoESr8)
-<br>_2024-05-21, Expiremental 3d map, project directory: https://github.com/joric/supraland/3d_
+<br>_2024-05-21 Expiremental 3d map, project directory: https://github.com/joric/supraland/3d_
 
 ### Community maps
 
