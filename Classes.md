@@ -4,6 +4,8 @@ This is the list of the original Supraland classes, as used in UE4. Also see [[S
 
 #### Jumppad_C
 
+There are two types, the legacy stuff uses a 3d velocity, the newer ones a direction and velocity._ ([discord](https://discord.com/channels/411867412045103104/569634940329787452/1241407899436322876))
+
 * Velocity (Vector) - used if exists and AllowStomp is false.
 * RelativeVelocity (Scalar) - used when Velocity is not set.
 * DisableMovementInAir (Bool) - disables steering
@@ -91,8 +93,6 @@ This is red one and blue one accordingly:
         }
 
 ```
-
-There are two types: _DavidM: the legacy stuff uses a 3d velocity, the newer ones a direction and velocity._ ([discord](https://discord.com/channels/411867412045103104/569634940329787452/1241407899436322876))
 
 Here are some examples, the choice of vector and scalar is looked up in the Supraland community map (it shows jump targets).
 
