@@ -9,7 +9,7 @@ Property             | Type    | Description
 RelativeVelocity     | float   | Used when Velocity is not set
 Velocity             | vector3 | Used instead of RelativeVelocity, if exists. Apparently also requires AllowStomp=true.
 DisableMovementInAir | bool    | Disables steering. Sets jumppad to blue, if false.
-AllowStomp           | bool    | Allows stomping (at start), also Shift to drop down. Sets jumppad to blue, if true.
+AllowStomp           | bool    | Allows stomping (at start), also Shift to drop down. Sets jumppad to blue.
 AllowTranslocator    | bool    |
 CenterActor          | bool    |
 PreviewPathTime      | float   |
