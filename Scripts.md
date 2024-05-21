@@ -29,7 +29,7 @@ Properties for all STU areas (i.e. names/transforms) are stored in the base area
 
 ### Entities
 
-See [[Entities]].
+See [[Classes]].
 
 ## gentiles.py
 
