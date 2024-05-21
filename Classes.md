@@ -140,8 +140,6 @@ Jumppad_266 (uses vector velocity):
 
 The `RelativeVelocity?` flag doesn't seem to matter (there are pads that use vector without that, e.g. Jumppad_266).
 
-Need investigating, why Jumppad97 uses scalar, but Jumppad_266 uses vector, there must be a version flag or something.
-
 For now it seems that the only property indicating legacy pad is `AllowStomp`.
 
 The underscore in the name is not it (e.g. `Jumppad8` is vector, `Jumppad90` is scalar).
