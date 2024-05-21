@@ -1,16 +1,23 @@
 This is the list of the original Supraland classes, as used in UE4. Also see [[Scripts]].
 
+
+
+
 ### Jumppads
 
 #### Jumppad_C
  
-* RelativeVelocity (Scalar)
-* Velocity (Vector)
-* AllowTranslocator (Bool) 
+* AllowStomp (Bool) - allows stomping
+* AllowTranslocator (Bool)
+* CenterActor (Bool) 
 * PreviewPathTime (Float) 
-* CenterActor (Bool)
 * Is Activated? (Bool)
-* DisableMovementInAir (Bool)
+* DisableMovementInAir (Bool) - disables steering
+* RelativeVelocity (Scalar) - used when Velocity is not set. Also apparently needs AllowStomp=true.
+* Velocity (Vector) - used if exists and AllowStomp is false.
+
+For jumppad to be blue it needs AllowStomp=True or DisableMovementInAir=False.
+From the game: _Orange jumppads take mid air control from you, blue ones let you steer, jump or stomp._ The first Supraland launchpad right after the village gates is blue because it has AllowStomp=True but it doesn't allow steering.
 
 ##### Jumppad details
 
@@ -57,8 +64,6 @@ Properties are:
 
 You can get proper launcher direction from its matrix (column 3).
 Some jumppads don't have compound velocity, oddly Jumppad63/Supraland doesn't have any velocity at all (must be default).
-
-Not sure how red and blue launchers are different. From the game: _Orange jumppads take mid air control from you, blue ones let you steer, jump or stomp._ The first Supraland launchpad right after the village gates is blue but doesn't allow strafing.
 
 This is red one and blue one accordingly:
 
