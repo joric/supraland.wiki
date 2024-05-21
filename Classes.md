@@ -28,6 +28,8 @@ The first Supraland launchpad right after the village gates is blue because it h
 
 #### Jumppad target
 
+There is no target.
+
 I've checked the map around some of the notable landing points, there's nothing indicating target points.
 My guess is jump pads show a parabola curve in editor so you can adjust the landing point visually
 (varying velocity parameters of the pad) but there's no explicit target ([confirmed](https://discord.com/channels/411867412045103104/569634940329787452/1241398379754426439)).
