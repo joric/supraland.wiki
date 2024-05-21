@@ -202,9 +202,9 @@ Many of them, multi-purpose
 
 Property | Type | Description
 --|--|--
-HitsToBreak | int | how many hits to break
-bObsidian | bool | is obsidian
-BrickType | enum | brick type, EMinecraftBrickType::NewEnumeratorXX
+HitsToBreak | int | How many hits to break
+bObsidian | bool | If obsidian
+BrickType | enum | Brick type, EMinecraftBrickType::NewEnumeratorXX
 
 ### Lift1_C
 
@@ -222,7 +222,7 @@ Spawnthing | object | ObjectName property (string) of the object contains spawn 
 Property | Type | Description
 --|--|--
 Value | int | Starting from SIU, probably means coin value
-bDoesntRotate | bool | animation
+bDoesntRotate | bool | Animation
 
 ### LotsOfCoinsX_C
 
