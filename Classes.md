@@ -199,7 +199,11 @@ Many of them, multi-purpose
 
 ### MinecraftBrick_C 
 
-Exports HitsToBreak, bObsidian. Need to export/support BrickType.
+Property | Type | Description
+--|--|--
+HitsToBreak | int | how many hits to break
+bObsidian | bool | is obsidian
+BrickType | enum | EMinecraftBrickType
 
 ### Lift1_C
 
