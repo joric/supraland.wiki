@@ -50,7 +50,7 @@ all the markers could help. Latest [[Scripts]] use KDTree to collect item locati
 
 Mass doesn't affect the trajectory, but g (~9.8) needs altering, probably because of the [crazy scaling](https://discord.com/channels/411867412045103104/569634940329787452/1009919437681459271) (the player is 0.2mm or so and the huge kid is like 20cm). Something like g * 95 works.
 
-Properties are:
+Example:
 
 ```json
   {
