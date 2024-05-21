@@ -4,7 +4,7 @@ This is the list of the original Supraland classes, as used in UE4. Also see [[S
 
 #### Jumppad_C
 
-* RelativeVelocity (Scalar) - used when Velocity is not set. Also apparently needs AllowStomp=true.
+* RelativeVelocity (Scalar) - used when Velocity is not set. Also apparently requires AllowStomp=true.
 * Velocity (Vector) - used if exists and AllowStomp is false. 
 * DisableMovementInAir (Bool) - disables steering
 * AllowStomp (Bool) - allows stomping
