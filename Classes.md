@@ -4,7 +4,9 @@ This is the list of the original Supraland classes from UE4 data files. Also see
 
 #### Jumppad_C
 
-Historically there are a few types, the legacy stuff uses a 3d velocity, the newer ones a direction and velocity ([discord](https://discord.com/channels/411867412045103104/569634940329787452/1241407899436322876)). Jumppad properties:
+Historically there are a few types, the legacy stuff uses a 3d velocity, the newer ones a direction and velocity ([discord](https://discord.com/channels/411867412045103104/569634940329787452/1241407899436322876)).
+
+Jumppad properties:
 
 * Velocity (Vector) - used if exists, else RelativeVelocity is used. Also apparently requires AllowStomp=false.
 * RelativeVelocity (Scalar) - used when Velocity is not set.
