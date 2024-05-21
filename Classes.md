@@ -212,6 +212,8 @@ Property | Type | Description
 Value | int | Starting from SIU, probably means coin value
 bDoesntRotate | bool | animation
 
+### LotsOfCoinsX_C
+
 There's no "coin stash" entity, but there are "LotsOfCoinsX_C" classes with X varying from 5 to 200.
 
 ### BP_Buy*_C
