@@ -157,14 +157,12 @@ Example (PipeCap11 and Secret_TeleportPipe1 are the ends of the pipe):
     "Properties": {
       "OtherPipe": {
         "ObjectName": "Secret_TeleportPipe1"
-        ...
           }
         }
       "Pipe": {
         "Outer": "PipeCap11"
-        ...
       }
-	}
+    }
 ```
 
 "OtherPipe" may be substituted with "otherPipeInOtherLevel", e.g.
