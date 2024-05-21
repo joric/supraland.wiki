@@ -207,6 +207,10 @@ Vertical lifts
 
 ### Coin_C
 
-* There's no "coin stash" entity, but there are "LotsOfCoinsX_C" classes with X varying from 5 to 200.
-* There's "Value" numerical field (starting from SIU), probably means coin value.
+Property | Type | Description
+--|--|--
+Value | int | Starting from SIU, probably means coin value
+bDoesntRotate | bool | animation
+
+There's no "coin stash" entity, but there are "LotsOfCoinsX_C" classes with X varying from 5 to 200.
 
