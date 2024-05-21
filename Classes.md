@@ -207,4 +207,6 @@ Vertical lifts
 
 ### Coin_C
 
-There's no "coin stash" entity, but there are "LotsOfCoinsX_C" classes with X varying from 5 to 200.
+* There's no "coin stash" entity, but there are "LotsOfCoinsX_C" classes with X varying from 5 to 200.
+* There's "Value" numerical field, probably means coin value.
+
