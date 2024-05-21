@@ -56,7 +56,6 @@ Example:
   {
     "Type": "Jumppad_C",
     "Name": "Jumppad96",
-    "Outer": "PersistentLevel",
     "Properties": {
       "Velocity": {
         "X": 4800.0,
@@ -86,9 +85,6 @@ This is red one and blue one accordingly:
         "Z": 1650.0
       },
       "RelativeVelocity": 1000.0,
-      "Material": {
-        "ObjectName": "MaterialInstanceDynamic_0",
-      }
 
    "name": "Jumppad266",
       "Velocity": {
@@ -100,13 +96,9 @@ This is red one and blue one accordingly:
       "AllowStomp": true,
       "PreviewPath": true,
       "PreviewPathTime": 6.0,
-      "Material": {
-        "ObjectName": "MaterialInstanceDynamic_0",
-        }
-
 ```
 
-Here are some examples, the choice of vector and scalar is looked up in the Supraland community map (it shows jump targets).
+More examples, the choice of vector and scalar is looked up in the Supraland community map (it shows jump targets).
 
 Jumppad2_49 (uses vector velocity):
 
