@@ -17,6 +17,7 @@ This project uses portions of code and data files from [Supra Community](https:/
 ### Video
 
 [![video joric's supraland 3d alpha version](https://img.youtube.com/vi/7fkqMHoESr8/hqdefault.jpg)](https://youtu.be/7fkqMHoESr8)
+<br>_Expiremental 3d map, project directory: https://github.com/joric/supraland/3d_
 
 ### Community maps
 
