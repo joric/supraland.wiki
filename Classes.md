@@ -214,3 +214,13 @@ bDoesntRotate | bool | animation
 
 There's no "coin stash" entity, but there are "LotsOfCoinsX_C" classes with X varying from 5 to 200.
 
+### BP_Buy
+
+Various BP_Buy*_C classes, used as shop items. Have Cost and PriceType properties.
+
+Property | Type | Description
+--|--|--
+Cost | int | Cost
+PriceType | enum | EPriceType::NewEnumerator5 - scrap, EPriceType::NewEnumerator6 - bones
+
+
