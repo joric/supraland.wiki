@@ -11,7 +11,7 @@ Jumppad_C properties:
 Property             | Type    | Description
 ---------------------|:-------:|------------
 RelativeVelocity     | float   | used when Velocity is not set
-Velocity             | vector3 | used if exists, else RelativeVelocity is used. Also apparently requires AllowStomp=false.
+Velocity             | vector3 | used if exists, else RelativeVelocity is used. Apparently requires AllowStomp=false.
 DisableMovementInAir | bool    | disables steering. Sets jumppad to blue, if false.
 AllowStomp           | bool    | allows stomping. Sets jumppad to blue, if true.
 AllowTranslocator    | bool    |
