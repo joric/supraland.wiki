@@ -17,8 +17,6 @@ Historically there are a few types, the legacy stuff uses a 3d velocity, the new
 
 From the game: _Orange jumppads take mid air control from you, blue ones let you steer, jump or stomp._ The first Supraland launchpad right after the village gates is blue because it has AllowStomp=True but it doesn't allow steering. Apparently, either setting is enough to turn jumppad blue, doesn't matter if it's AllowStomp=True or DisableMovementInAir=False.
 
-##### Jumppad details
-
 I've checked the map around some of the notable landing points, there's nothing indicating target points.
 My guess is jump pads show a parabola curve in editor so you can adjust the landing point visually
 (varying velocity parameters of the pad) but there's no explicit target ([confirmed](https://discord.com/channels/411867412045103104/569634940329787452/1241398379754426439)).
