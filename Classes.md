@@ -6,7 +6,7 @@ This is the list of the original Supraland classes, as used in UE4. Also see [[S
 
 There are two types, the legacy stuff uses a 3d velocity, the newer ones a direction and velocity. ([discord](https://discord.com/channels/411867412045103104/569634940329787452/1241407899436322876))
 
-* Velocity (Vector) - used if exists and AllowStomp is false.
+* Velocity (Vector) - used if exists, else RelativeVelocity is used. Also apparently needs AllowStomp set to false.
 * RelativeVelocity (Scalar) - used when Velocity is not set.
 * DisableMovementInAir (Bool) - disables steering
 * AllowStomp (Bool) - allows stomping
