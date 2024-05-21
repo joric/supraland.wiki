@@ -45,7 +45,7 @@ y += vy * dt;
 z += vz * dt;
 ```
 
-It's impossible to guess where the projectile lands without a collision geometry. Latest [[Scripts]] use KDTree to collect marker locations for an improvised heightmap and use 3 points closest to a moving projectile as a collision plane to calculate z coordinate of the fall (it's not very accurate, but it kind of works).
+It's impossible to guess where the projectile lands without a collision geometry. Latest [[Scripts]] use KDTree to collect marker locations for an improvised heightmap and use 3 points closest to a moving projectile as a collision plane to calculate z-coordinate of the fall.
 
 Mass doesn't affect the trajectory, but g (~9.8) needs altering, probably because of the [crazy scaling](https://discord.com/channels/411867412045103104/569634940329787452/1009919437681459271) (the player is 0.2mm or so and the huge kid is like 20cm). Something like g * 95 works.
 
