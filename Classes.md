@@ -15,7 +15,7 @@ There are two mechanics, the legacy stuff uses a 3d velocity, the newer ones a d
 * PreviewPathTime (Float) 
 * Is Activated? (Bool)
 
-Jumppads also may be red or blue. For jumppad to be blue it requires AllowStomp=True or DisableMovementInAir=False.
+Apparently, for jumppad to be blue it requires AllowStomp=True or DisableMovementInAir=False.
 
 From the game: _Orange jumppads take mid air control from you, blue ones let you steer, jump or stomp._ The first Supraland launchpad right after the village gates is blue because it has AllowStomp=True but it doesn't allow steering.
 
