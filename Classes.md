@@ -7,7 +7,7 @@ This is the list of the original Supraland classes from UE4 data files. Also see
 Property             | Type    | Description
 ---------------------|:-------:|------------
 RelativeVelocity     | float   | used when Velocity is not set
-Velocity             | vector3 | used if exists, else RelativeVelocity is used. Apparently requires AllowStomp=false.
+Velocity             | vector3 | used instead of RelativeVelocity, if exists. Apparently requires AllowStomp=false.
 DisableMovementInAir | bool    | disables steering. Sets jumppad to blue, if false.
 AllowStomp           | bool    | allows stomping. Sets jumppad to blue, if true.
 AllowTranslocator    | bool    |
