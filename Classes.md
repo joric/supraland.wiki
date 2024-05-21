@@ -138,7 +138,7 @@ Jumppad_266 (uses vector velocity):
 
 The `RelativeVelocity?` flag doesn't seem to matter (there are pads that use vector without that, e.g. Jumppad_266).
 
-For now it seems that the only property indicating legacy pad is `AllowStomp`.
+For now it seems that the only property reliably indicating legacy pad is `AllowStomp` (3d Velocity can be sometimes ignored).
 
 TODO: Investigate `Jumppad92` and `Jumppad21_2`, why they pointed down.
 
