@@ -151,8 +151,6 @@ The `RelativeVelocity?` flag doesn't seem to matter (there are pads that use vec
 
 For now it seems that the only property reliably indicating legacy pad is `AllowStomp` (3d Velocity can be sometimes ignored).
 
-TODO: Investigate `Jumppad92` and `Jumppad21_2`, why they pointed down.
-
 ## Pipes
 
 Pipe teleports use `PipesystemNew_C` and `PipesystemNewDLC_C` classes.
