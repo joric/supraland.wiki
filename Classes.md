@@ -8,14 +8,14 @@ There are two mechanics, the legacy stuff uses a 3d velocity, the newer ones a d
 
 * Velocity (Vector) - used if exists, else RelativeVelocity is used. Also apparently needs AllowStomp set to false.
 * RelativeVelocity (Scalar) - used when Velocity is not set.
-* DisableMovementInAir (Bool) - disables steering
-* AllowStomp (Bool) - allows stomping
+* DisableMovementInAir (Bool) - disables steering. Sets jumppad to blue, if false.
+* AllowStomp (Bool) - allows stomping. Sets jumppad to blue, if troe.
 * AllowTranslocator (Bool)
 * CenterActor (Bool) 
 * PreviewPathTime (Float) 
 * Is Activated? (Bool)
 
-Jumppads also may be red or blue. For jumppad to be blue it needs AllowStomp=True or DisableMovementInAir=False.
+Jumppads also may be red or blue. For jumppad to be blue it requires AllowStomp=True or DisableMovementInAir=False.
 
 From the game: _Orange jumppads take mid air control from you, blue ones let you steer, jump or stomp._ The first Supraland launchpad right after the village gates is blue because it has AllowStomp=True but it doesn't allow steering.
 
