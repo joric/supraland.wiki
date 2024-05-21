@@ -205,6 +205,13 @@ Exports HitsToBreak, bObsidian. Need to export/support BrickType.
 
 Vertical lifts
 
+### Chest_C
+
+Property | Type | Description
+--|--|--
+Coins | int | How many coins to hold
+Spawnthing | object | ObjectName property (string) of the object contains spawn class
+
 ### Coin_C
 
 Property | Type | Description
