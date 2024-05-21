@@ -1,4 +1,4 @@
-Also see [[Scripts]].
+This is the list of the original Supraland classes, as used in UE4. Also see [[Scripts]].
 
 ### Jumppads
 
