@@ -4,13 +4,15 @@ This is the list of the original Supraland classes, as used in UE4. Also see [[S
 
 #### Jumppad_C
  
-* Velocity (Vector)
 * RelativeVelocity (Scalar)
+* Velocity (Vector)
 * AllowTranslocator (Bool) 
 * PreviewPathTime (Float) 
 * CenterActor (Bool)
 * Is Activated? (Bool)
 * DisableMovementInAir (Bool)
+
+##### Jumppad details
 
 I've checked the map around some of the notable landing points, there's nothing indicating target points.
 My guess is jump pads show a parabola curve in editor so you can adjust the landing point visually
