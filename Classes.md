@@ -203,7 +203,7 @@ Property | Type | Description
 --|--|--
 HitsToBreak | int | how many hits to break
 bObsidian | bool | is obsidian
-BrickType | enum | EMinecraftBrickType
+BrickType | enum | brick type, EMinecraftBrickType::NewEnumeratorXX
 
 ### Lift1_C
 
