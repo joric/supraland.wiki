@@ -247,9 +247,6 @@ Here it is for all 3 games. I am not sure where I got data for maps before SIU (
 
 SIU introduces areas (levels), each area has its own world matrix. you have to transform objects accordingly. Properties for all STU areas (i.e. names/transforms) are stored in the base area, DLC2_Complete, in the LevelStreamingAlwaysLoaded nodes.
 
-<details>
-<summary>Expand</summary>
-
 ```json
   {
     "Type": "LevelStreamingAlwaysLoaded",
@@ -312,8 +309,6 @@ SIU introduces areas (levels), each area has its own world matrix. you have to t
     }
   },
 ```
-
-</details>
 
 ### TriggerVolume_C
 
