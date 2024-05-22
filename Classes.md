@@ -6,7 +6,7 @@ This is the list of the original Supraland classes from UE4 data files. Also see
 
 Property             | Type    | Description
 ---------------------|:-------:|------------
-Velocity             | vector3 | 3d velocity. Overrides "RelativeVelocity" if AllowStomp=true.
+Velocity             | vector3 | 3d velocity. Overrides "RelativeVelocity" (apparently only when AllowStomp=true).
 RelativeVelocity     | float   | Scalar velocity, always presents. Used for newer pads that don't have 3d velocity.
 RelativeVelocity?    | bool    | Usually false if set. Some pads don't have this flag and still use 3d velocity.
 DisableMovementInAir | bool    | Disables steering. Sets jumppad to blue, if false.
