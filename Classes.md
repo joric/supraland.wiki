@@ -8,7 +8,7 @@ Property             | Type    | Description
 ---------------------|:-------:|------------
 RelativeVelocity     | float   | Used when Velocity is not set
 Velocity             | vector3 | Used instead of RelativeVelocity, if exists. Apparently also requires AllowStomp=true.
-RelativeVelocity?    | bool    | Usually false if set. Some pads use 3d velocity and don't have this flag.
+RelativeVelocity?    | bool    | Usually false if set. Some pads don't have this flag and still use 3d velocity.
 DisableMovementInAir | bool    | Disables steering. Sets jumppad to blue, if false.
 AllowStomp           | bool    | Allows stomping at start (also in mid-air, to drop down). Sets jumppad to blue if true.
 AllowTranslocator    | bool    | Whether its possible to throw a translocator ball
