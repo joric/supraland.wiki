@@ -14,7 +14,7 @@ AllowStomp           | bool    | Allows stomping at start (also in mid-air, to d
 AllowTranslocator    | bool    | Whether its possible to throw a translocator ball
 CenterActor          | bool    | Center the projectile for precision
 PreviewPath          | bool    | Path preview (UE editor stuff)
-PreviewPathTime      | float   | Time for PreviewPath
+PreviewPathTime      | float   | Time for PreviewPath in seconds
 Is Activated?        | bool    | If activated (for initially disabled launchpads)
 
 Historically there are a few types, the legacy stuff uses a 3d velocity, the newer ones a direction and velocity ([discord](https://discord.com/channels/411867412045103104/569634940329787452/1241407899436322876)).
