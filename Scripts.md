@@ -34,7 +34,7 @@ See [[Classes]].
 
 Originally "GENERATE SLIPPY MAP TILES" by Jeff Thompson and Dan Davis. I've added jpeg support and 0 scale level support.
 
-* Current version: https://github.com/joric/supraland/blob/main/scripts/gentiles.py
+* https://github.com/joric/supraland/blob/main/scripts/gentiles.py
 
 You can use lossless compression for the selected levels, see [viva-games cmd](https://github.com/joric/viva-games/blob/main/scripts/rebuild.cmd).
 I personally don't want lossless compression for this map, 5-8 megs is big enough.
@@ -49,6 +49,8 @@ and then upscaled to 8192x8192. It's probably possible to upscale other maps as 
 like [Upscayl](https://upscayl.github.io) but it's quite slow and the size will be 16x (~256 megs for 3 maps).
 
 ### UE4Reader.js
+
+* https://github.com/joric/supraland/blob/main/js/lib/UE4Reader.js
 
 UE4 save file format (GVAS) parser in javascript. Originaly by LewisPattJr (see, https://github.com/SupraGamesCommunity/map-sl/commit/5c2daddbf).
 I've added "Translation" node support to load player position from SIU.
