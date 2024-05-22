@@ -194,6 +194,129 @@ They are initialized in pipe system builders, `PipeSystemBuilder_C` (not support
 
 ## Misc
 
+### PlayerMapActor_C
+
+Since SIU, has MapWorld* nodes to store word limits
+
+```json
+    "Type": "PlayerMapActor_C",
+    "Name": "PlayerMapActor_2",
+      "MapWorldCenter": {
+        "X": 0.0,
+        "Y": -19000.0,
+        "Z": 10000.0
+      },
+      "MapWorldSize": 147456.0,
+      "MapWorldUpperLeft": {
+        "X": -73728.0,
+        "Y": -92728.0,
+        "Z": 10000.0
+      },
+      "MapWorldLowerRight": {
+        "X": 73728.0,
+        "Y": 54728.0,
+        "Z": 10000.0
+      },
+      "CaptureHeight": 30000.0,
+```
+
+### LevelStreamingAlwaysLoaded
+
+Stores sublevel info
+
+```
+  {
+    "Type": "LevelStreamingAlwaysLoaded",
+    "Name": "LevelStreamingAlwaysLoaded_0",
+    "Outer": "DLC2_Complete",
+    "Properties": {
+      "WorldAsset": {
+        "AssetPathName": "/Game/FirstPersonBP/Maps/DLC2_Area0_Below.DLC2_Area0_Below",
+        "SubPathString": ""
+      },
+      "LevelTransform": {
+        "Rotation": {
+          "X": -0.0,
+          "Y": 0.0,
+          "Z": -0.9238795638084412,
+          "W": 0.38268327713012695
+        },
+        "Translation": {
+          "X": 32500.0,
+          "Y": -5100.0,
+          "Z": 23000.0
+        }
+      },
+      "LevelColor": {
+        "R": 1.0,
+        "G": 0.5940962433815002,
+        "B": 0.2023780345916748,
+        "A": 1.0
+      }
+    }
+  },
+  {
+    "Type": "LevelStreamingAlwaysLoaded",
+    "Name": "LevelStreamingAlwaysLoaded_2",
+    "Outer": "DLC2_Complete",
+    "Properties": {
+      "WorldAsset": {
+        "AssetPathName": "/Game/FirstPersonBP/Maps/DLC2_FinalBoss.DLC2_FinalBoss",
+        "SubPathString": ""
+      },
+      "LevelTransform": {
+        "Rotation": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 0.976296067237854,
+          "W": -0.21643954515457153
+        },
+        "Translation": {
+          "X": -10600.0,
+          "Y": -29900.0,
+          "Z": 565.0
+        }
+      },
+      "LevelColor": {
+        "R": 1.0,
+        "G": 0.1352529525756836,
+        "B": 0.13193708658218384,
+        "A": 1.0
+      }
+    }
+  },
+  {
+    "Type": "LevelStreamingAlwaysLoaded",
+    "Name": "LevelStreamingAlwaysLoaded_3",
+    "Outer": "DLC2_Complete",
+    "Properties": {
+      "WorldAsset": {
+        "AssetPathName": "/Game/FirstPersonBP/Maps/DLC2_PostRainbow.DLC2_PostRainbow",
+        "SubPathString": ""
+      },
+      "LevelTransform": {
+        "Rotation": {
+          "X": 0.0,
+          "Y": -0.0,
+          "Z": 0.9455186128616333,
+          "W": 0.3255680799484253
+        },
+        "Translation": {
+          "X": -56697.0,
+          "Y": -42517.8203125,
+          "Z": 9700.0
+        }
+      },
+      "LevelColor": {
+        "R": 1.0,
+        "G": 0.0,
+        "B": 0.6438708305358887,
+        "A": 1.0
+      }
+    }
+  },
+```  
+
 ### TriggerVolume_C
 
 Many of them, multi-purpose
