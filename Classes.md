@@ -220,7 +220,7 @@ Since SIU, there are MapWorld* nodes to store world size.
       "CaptureHeight": 30000.0,
 ```
 
-Here it is for all 3 games. I forgot where I got data for maps before SIU ("Map.json" and "Crash.json" don't have them), If you find those numbers, let me know.
+Here it is for all 3 games. I am not sure where I got data for maps before SIU (probably from the community maps, as "Map.json" and "Crash.json" don't have them). If know the origin of those numbers, let me know.
 
 ```json
   "sl":  { 
