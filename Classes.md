@@ -196,7 +196,7 @@ They are initialized in pipe system builders, `PipeSystemBuilder_C` (not support
 
 ### PlayerMapActor_C
 
-Since SIU, there are MapWorld* nodes to store world size.
+Since SIU, there are MapWorld* nodes to store world size. It's used to render the map.
 
 ```json
     "Type": "PlayerMapActor_C",
