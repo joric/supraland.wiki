@@ -223,16 +223,18 @@ Since SIU, there are MapWorld* nodes to store world size.
 Here it is for all 3 games. I am not sure where I got data for maps before SIU (probably from the community maps, as "Map.json" and "Crash.json" don't have them). If know the origin of those numbers, let me know.
 
 ```json
-// SL
+    "sl": {
       "MapWorldCenter": { "X": 13000.0, "Y": -2000.0, "Z": 0.0 },
       "MapWorldSize": 175000.0,
       "MapWorldUpperLeft": { "X": -74500.0, "Y": -89500.0, "Z": 0.0 },
       "MapWorldLowerRight": { "X": 100500.0, "Y": 85500.0, "Z": 0.0 },
-// SLC
+    },
+    "slc" : {
       "MapWorldCenter": { "X": 25991.0, "Y": -16.0, "Z": 0.0  },
       "MapWorldSize": 90112.0,
       "MapWorldUpperLeft": { "X": -19065.0, "Y": -45040.0, "Z": 0.0 },
       "MapWorldLowerRight": { "X": 71047.0, "Y": 45072.0, "Z": 0.0 },
+    }
 ```
 
 SIU introduces areas (levels), each area has its own world matrix. you have to transform objects accordingly. Properties for all STU areas (i.e. names/transforms) are stored in the base area, DLC2_Complete, in the LevelStreamingAlwaysLoaded nodes.
