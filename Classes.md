@@ -236,7 +236,6 @@ Here it is for all three games. I am not sure where I got data for maps before S
       "MapWorldLowerRight": { "X": 71047.0, "Y": 45072.0, "Z": 0.0 },
   },
   "siu": {
-      title: 'Supraland Six Inches Under',
       "MapWorldCenter": { "X": 0.0, "Y": -19000.0, "Z": 10000.0 },
       "MapWorldSize": 147456.0,
       "MapWorldUpperLeft": { "X": -73728.0, "Y": -92728.0, "Z": 10000.0 },
