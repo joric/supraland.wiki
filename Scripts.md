@@ -48,6 +48,11 @@ Supraland Crash doesn't have a map in resources so it was captured in the game e
 and then upscaled to 8192x8192. It's probably possible to upscale other maps as well, say to 32768x32768 (4x) with something
 like [Upscayl](https://upscayl.github.io) but it's quite slow and the size will be 16x (~256 megs for 3 maps).
 
+### UE4Reader.js
+
+UE4 save file format (GVAS) parser in javascript. Originaly by LewisPattJr (see, https://github.com/SupraGamesCommunity/map-sl/commit/5c2daddbf).
+I've added "Translation" node support to load player position from SIU.
+
 ## References
 
 * https://github.com/joric/supraland
