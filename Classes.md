@@ -222,7 +222,7 @@ Since SIU, has MapWorld* nodes to store word limits
 
 ### LevelStreamingAlwaysLoaded
 
-Stores sublevel info
+Stores sublevel info. SIU introduces areas (levels), each area has its own world matrix. you have to transform objects accordingly. Properties for all STU areas (i.e. names/transforms) are stored in the base area, DLC2_Complete:
 
 ```
   {
