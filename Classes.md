@@ -223,24 +223,19 @@ Since SIU, there are MapWorld* nodes to store world size.
 Here it is for all 3 games. Not sure where I got data for maps before SIU, If you find those numbers, let me know.
 
 ```json
-  'sl':  { 
-      title: 'Supraland',
+  "sl":  { 
       "MapWorldCenter": { "X": 13000.0, "Y": -2000.0, "Z": 0.0 },
       "MapWorldSize": 175000.0,
       "MapWorldUpperLeft": { "X": -74500.0, "Y": -89500.0, "Z": 0.0 },
       "MapWorldLowerRight": { "X": 100500.0, "Y": 85500.0, "Z": 0.0 },
    },
-
-  'slc': {
-    title: 'Supraland Crash',
+  "slc": {
       "MapWorldCenter": { "X": 25991.0, "Y": -16.0, "Z": 0.0  },
       "MapWorldSize": 90112.0,
       "MapWorldUpperLeft": { "X": -19065.0, "Y": -45040.0, "Z": 0.0 },
       "MapWorldLowerRight": { "X": 71047.0, "Y": 45072.0, "Z": 0.0 },
    },
-
-  'siu': {
-      title: 'Supraland Six Inches Under',
+  "siu": {
       "MapWorldCenter": { "X": 0.0, "Y": -19000.0, "Z": 10000.0 },
       "MapWorldSize": 147456.0,
       "MapWorldUpperLeft": { "X": -73728.0, "Y": -92728.0, "Z": 10000.0 },
