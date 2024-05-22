@@ -285,36 +285,6 @@ Stores sublevel info. SIU introduces areas (levels), each area has its own world
       }
     }
   },
-  {
-    "Type": "LevelStreamingAlwaysLoaded",
-    "Name": "LevelStreamingAlwaysLoaded_3",
-    "Outer": "DLC2_Complete",
-    "Properties": {
-      "WorldAsset": {
-        "AssetPathName": "/Game/FirstPersonBP/Maps/DLC2_PostRainbow.DLC2_PostRainbow",
-        "SubPathString": ""
-      },
-      "LevelTransform": {
-        "Rotation": {
-          "X": 0.0,
-          "Y": -0.0,
-          "Z": 0.9455186128616333,
-          "W": 0.3255680799484253
-        },
-        "Translation": {
-          "X": -56697.0,
-          "Y": -42517.8203125,
-          "Z": 9700.0
-        }
-      },
-      "LevelColor": {
-        "R": 1.0,
-        "G": 0.0,
-        "B": 0.6438708305358887,
-        "A": 1.0
-      }
-    }
-  },
 ```  
 
 ### TriggerVolume_C
