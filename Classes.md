@@ -311,7 +311,7 @@ LevelStreamingAlwaysLoaded stores sublevel info. SIU introduces areas (levels), 
   },
 ```
 
-</summary>
+</details>
 
 ### TriggerVolume_C
 
