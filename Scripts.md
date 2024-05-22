@@ -52,7 +52,7 @@ like [Upscayl](https://upscayl.github.io) but it's quite slow and the size will 
 
 * https://github.com/joric/supraland/blob/main/js/lib/UE4Reader.js
 
-UE4 save file format (GVAS) parser in javascript. Originaly by LewisPattJr (see, https://github.com/SupraGamesCommunity/map-sl/commit/5c2daddbf).
+UE4 save file format (GVAS) parser in javascript. Originaly by LewisPattJr (see commit [5c2daddbf](https://github.com/SupraGamesCommunity/map-sl/commit/5c2daddbf)).
 I've added "Translation" node support to load player position from SIU.
 
 ## References
