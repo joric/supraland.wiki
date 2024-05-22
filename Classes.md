@@ -196,7 +196,7 @@ They are initialized in pipe system builders, `PipeSystemBuilder_C` (not support
 
 ### PlayerMapActor_C
 
-Since SIU, has MapWorld* nodes to store word limits
+Since SIU, there are MapWorld* nodes to store world size.
 
 ```json
     "Type": "PlayerMapActor_C",
