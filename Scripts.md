@@ -53,7 +53,7 @@ like [Upscayl](https://upscayl.github.io) but it's quite slow and the size will 
 * https://github.com/joric/supraland/blob/main/js/lib/UE4Reader.js
 
 Parses UE4 save file format (GVAS). Originaly by LewisPattJr (see [5c2daddbf](https://github.com/SupraGamesCommunity/map-sl/commit/5c2daddbf)).
-I've added "Translation" node support to load player position from SIU, it uses compound "Translation" node instead of "Vector" (since 3349 there's also a Scale3D component). There are other js GVAS readers (e.g. [UESaveTool](https://github.com/ch1pset/UESaveTool)), but they don't seem compatible with Supraland saves.
+I've added "Translation" node support to load player position from SIU, it uses compound "Translation" node instead of "Vector" (since 1.2.3349 there's also a Scale3D component). There are other js GVAS readers (e.g. [UESaveTool](https://github.com/ch1pset/UESaveTool)), but they don't seem compatible with Supraland saves.
 
 ## References
 
