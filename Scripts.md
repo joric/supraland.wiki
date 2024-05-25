@@ -1,4 +1,4 @@
-## supraland-parser.py
+### supraland-parser.py
 
 This is based on [UE4Parse](https://github.com/MinshuG/pyUE4Parse.git) json output format.
 Current version is pyUE4Parse commit `90e309b`.
@@ -6,7 +6,7 @@ Current version is pyUE4Parse commit `90e309b`.
 * Current version: https://github.com/joric/supraland/blob/main/scripts/supraland_parser.py
 * Launcher: https://github.com/joric/supraland/tree/main/scripts/run.cmd
 
-### How to run
+#### How to run
 
 * Install UE4Parse module: `pip install git+https://github.com/joric/pyUE4Parse.git`
 * Install dependencies: `pip install mathutils aes`
@@ -14,7 +14,7 @@ Current version is pyUE4Parse commit `90e309b`.
 
 Note that you have to export levels first, they are large (100+ mb) json files, stored in %temp% directory. Script uses them to export a smaller marker json files (about 300k) that can be used in the interactive map.
 
-### Textures
+#### Textures
 
 Script exports some maps, you also can export all images in FModel, right click on Materials, "Save Folder's Packages Textures".
 
@@ -22,15 +22,15 @@ Script exports some maps, you also can export all images in FModel, right click 
 * SupralandSIU/Content/Blueprints/PlayerMap/Textures
 * SupralandSIU/Content/Blueprints/Levelobjects
 
-### Areas
+#### Areas
 
 SIU introduces areas (levels), each area has its own world matrix. you have to transform objects accordingly. Properties for all STU areas (i.e. names/transforms) are stored in the base area, DLC2_Complete, in the LevelStreamingAlwaysLoaded nodes.
 
-### Entities
+#### Entities
 
 See [[Classes]].
 
-## gentiles.py
+### gentiles.py
 
 Originally "GENERATE SLIPPY MAP TILES" by Jeff Thompson and Dan Davis. I've added jpeg support and 0 scale level support.
 
