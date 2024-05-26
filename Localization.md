@@ -1,3 +1,5 @@
+## String table
+
 Before implementing a text search, we need a string table for the items. It is in localization folder, can be extracted with [FModel](https://github.com/4sval/FModel). String have hashes and sorted alphabetically. Example data: (`Supraland/Content/Localization/Game/en/Game.json`):
 
 ```json
@@ -20,3 +22,7 @@ Before implementing a text search, we need a string table for the items. It is i
 Probably can be automated with scripting, but I do not know how to link level data and resources automatically, hash search doesn't find anything.
 
 Also not all items have names, e.g. `EnemySpawn1_C` (wooden grave) has no name, there's no "Wooden grave" string, only "Destroy Wooden Graves" and "You can now destroy wooden graves and prevent enemy respawning from these." for the "Holy Sword". Repeated entries are probably for different kinds of weapons, e.g. there are two holy swords, `BuySwordHoly1_C` and `BuySwordHoly2_C`.
+
+## References
+
+* https://github.com/4sval/FModel
