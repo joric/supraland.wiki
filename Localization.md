@@ -19,7 +19,7 @@ Before implementing a text search, we need a string table for the items. It is i
 }
 ```
 
-From the [documentation](https://allcorrectgames.com/insights/game-localization-in-unity-and-unreal-engine):
+From the [UE documentation](https://allcorrectgames.com/insights/game-localization-in-unity-and-unreal-engine):
 
 _An FText object is then created for each UI text element. This isn’t just a string of text: it has a special structure that allows you to change cultures on the fly. When an FText object is created and the Localizable parameter is set to Yes (as it is by default), the text element is assigned a key that looks like this: «9567B129548DD2468752BA0F5». This key allows the text element to be identified during localization._
 
