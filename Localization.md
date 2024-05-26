@@ -23,20 +23,24 @@ From the [UE documentation](https://allcorrectgames.com/insights/game-localizati
 
 _An FText object is then created for each UI text element. This isn’t just a string of text: it has a special structure that allows you to change cultures on the fly. When an FText object is created and the Localizable parameter is set to Yes (as it is by default), the text element is assigned a key that looks like this: «9567B129548DD2468752BA0F5». This key allows the text element to be identified during localization._
 
-Probably can be automated with scripting, but I do not know how to link all classes and names automatically, hash search doesn't find anything. Some objects have text entries, e.g.
+Probably can be automated with scripting, some objects have text entries, e.g.
 
 ```json
-      "bKeepTextOnScreen": true,
-      "UseTextStatus0": {
+    "Type": "DeadHero_C",
+    "Name": "DeadHero2Austin",
+    "Properties" :
+      "Name of Souvenir": {
         "Namespace": "",
-        "Key": "85958B4A4EEAA95182C8CA8E6EDF71B0",
-        "SourceString": "We can't get in yet, darling. You need to get the two MacGuffins from the blue and the purple Crystal. Then return to me!"
-      },
+        "Key": "ADAD6E46431FCFF06C3B429C195BAA88",
+        "SourceString": "Spy glasses"
+      }
+   }
+}
 ```
 Has its own string table entry:
 
 ```json
-    "85958B4A4EEAA95182C8CA8E6EDF71B0": "We can't get in yet, darling. You need to get the two MacGuffins from the blue and the purple Crystal. Then return to me!",
+"ADAD6E46431FCFF06C3B429C195BAA88": "Spy glasses",
 ```
 
 Also not all items have names, e.g. `EnemySpawn1_C` (wooden grave) has no name, there's no "Wooden grave" string, only "Destroy Wooden Graves" and "You can now destroy wooden graves and prevent enemy respawning from these." for the "Holy Sword". Repeated entries are probably for different kinds of weapons, e.g. there are two holy swords, `BuySwordHoly1_C` and `BuySwordHoly2_C`.
