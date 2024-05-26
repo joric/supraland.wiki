@@ -45,7 +45,7 @@ Has its own string table entry:
 "ADAD6E46431FCFF06C3B429C195BAA88": "Spy glasses",
 ```
 
-Most of the items don't have strings in level data, it's in blueprints.
+Most of the items don't have strings in level data, it's in the blueprints.
 
 E.g. `Supraland/Content/Blueprints/Levelobjects/BuySwordHoly2.uasset`:
 
