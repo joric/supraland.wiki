@@ -43,7 +43,7 @@ Has its own string table entry:
 "ADAD6E46431FCFF06C3B429C195BAA88": "Spy glasses",
 ```
 
-But most of the upgrade items don't have a reference to a string table, it's not in the level data, probably in blueprints.
+But most of the upgrade items don't have a reference to a string table, it's not in the level data, but in blueprints.
 
 E.g. `Supraland/Content/Blueprints/Levelobjects/BuySwordHoly2.uasset`:
 
