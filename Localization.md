@@ -45,6 +45,37 @@ Has its own string table entry:
 
 But most of the upgrade items don't have a reference to a string table, it's not in the level data, probably in blueprints.
 
+E.g. `Supraland/Content/Blueprints/Levelobjects/BuySwordHoly2.uasset`:
+
+```json
+  {
+    "Type": "TextRenderComponent",
+    "Name": "Name2_GEN_VARIABLE",
+    "Outer": "BuySwordHoly2_C",
+    "Class": "UScriptClass'TextRenderComponent'",
+    "Properties": {
+      "Text": {
+        "Namespace": "",
+        "Key": "728A3CFA4C013A24881DC3849D321415",
+        "SourceString": "Holy Sword",
+        "LocalizedString": "Holy Sword"
+      },
+      "HorizontalAlignment": "EHTA_Center",
+      "WorldSize": 22.0,
+      "RelativeLocation": {
+        "X": -7.208509E-05,
+        "Y": -0.00022804737,
+        "Z": 77.818115
+      },
+      "RelativeRotation": {
+        "Pitch": 0.0,
+        "Yaw": 179.99864,
+        "Roll": 0.0
+      }
+    }
+  },
+```
+
 Also not all items have names, e.g. `EnemySpawn1_C` (wooden grave) has no name, there's no "Wooden grave" string, only "Destroy Wooden Graves" and "You can now destroy wooden graves and prevent enemy respawning from these." for the "Holy Sword". Repeated entries are probably for different kinds of weapons, e.g. there are two holy swords, `BuySwordHoly1_C` and `BuySwordHoly2_C`.
 
 ## References
