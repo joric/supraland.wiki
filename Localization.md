@@ -70,7 +70,7 @@ Has its own entry:
 "728A3CFA4C013A24881DC3849D321415": "Holy Sword",
 ```
 
-Also not all items have names, e.g. `EnemySpawn1_C` (wooden grave) has no name, there's no "Wooden grave" string, only "Destroy Wooden Graves" and "You can now destroy wooden graves and prevent enemy respawning from these." for the "Holy Sword". Repeated entries are probably for different kinds of weapons, e.g. there are two holy swords, `BuySwordHoly1_C` and `BuySwordHoly2_C`.
+Also not all items have names, e.g. `EnemySpawn1_C` (wooden grave) has no name, there's no "Wooden grave" string, only "Destroy Wooden Graves" and "You can now destroy wooden graves and prevent enemy respawning from these." for the "Holy Sword". Repeated entries are for different kinds of weapons, e.g. there are two holy swords, `BuySwordHoly1_C` and `BuySwordHoly2_C`.
 
 ## References
 
