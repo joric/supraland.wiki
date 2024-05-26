@@ -1,6 +1,6 @@
 ## String table
 
-Before implementing a text search, we need a string table for the items. It is in localization folder, can be extracted with [FModel](https://github.com/4sval/FModel). String have hashes and sorted alphabetically. Example data: (`Supraland/Content/Localization/Game/en/Game.json`):
+Before implementing a text search, we need a string table for the items. It is in localization folder, can be extracted with [FModel](https://github.com/4sval/FModel). String have unique ids and sorted alphabetically. Example data: (`Supraland/Content/Localization/Game/en/Game.json`):
 
 ```json
 {
