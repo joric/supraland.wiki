@@ -43,7 +43,7 @@ Has its own string table entry:
 "ADAD6E46431FCFF06C3B429C195BAA88": "Spy glasses",
 ```
 
-But most of the upgrade items don't have a reference to a string table, it's not in the level data, but in blueprints.
+But most of the upgrade items don't have a reference to a string table, it's not in the level data, probably in blueprints.
 
 Also not all items have names, e.g. `EnemySpawn1_C` (wooden grave) has no name, there's no "Wooden grave" string, only "Destroy Wooden Graves" and "You can now destroy wooden graves and prevent enemy respawning from these." for the "Holy Sword". Repeated entries are probably for different kinds of weapons, e.g. there are two holy swords, `BuySwordHoly1_C` and `BuySwordHoly2_C`.
 
