@@ -17,4 +17,4 @@ Before implementing a text search, we need a string table for the items. It is i
 
 Probably can be automated with scripting, but I do not know how to link level data and resources automatically, hash search doesn't find anything.
 
-Also not all items have names, e.g. `EnemySpawn1_C` (wooden grave) has no name, there's no "Wooden grave" string, only "Destroy Wooden Graves" and "You can now destroy wooden graves and prevent enemy respawning from these." (for the "Holy Sword", `BuySwordHoly2_C`).
+Also not all items have names, e.g. `EnemySpawn1_C` (wooden grave) has no name, there's no "Wooden grave" string, only "Destroy Wooden Graves" and "You can now destroy wooden graves and prevent enemy respawning from these." (for the `BuySwordHoly2_C`, "Holy Sword").
