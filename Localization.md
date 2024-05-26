@@ -26,6 +26,8 @@ _An FText object is then created for each UI text element. This isn’t just a s
 Probably can be automated with scripting, some objects have text entries, e.g.
 
 ```json
+{
+  {
     "Type": "DeadHero_C",
     "Name": "DeadHero2Austin",
     "Properties" :
