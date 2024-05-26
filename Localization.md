@@ -3,18 +3,20 @@ Before implementing a text search, we need a string table for the items. It is i
 ```json
 {
   "": {
-    "0935FCD14D9DEF19E3E7A39450D416E9": "Destroy Stone Graves",
-    "D832A161437C949958F80AB1CB5E2482": "Destroy Wooden Graves",
-    "C3341A684DFA91BDF79F51AEC157F8E0": "Destroy the sea of skulls!",
-    "2DA0AF46457DD5CC7C392A9CA03DFB36": "Destroyed Spawn Points: ",
-    "D293A2F7472F57B0B2695392A566CBA9": "Detector",
-    "AD93C117489A6BE449CFF691E7362427": "Detects chests now in a radius of up to 100m",
-    "038A6BDF4DD5B505FEC60FB9C4DAC750": "Diamond Pickaxe",
-    "18C0A36A4706E277A164549699EE9946": "Diamond Pickaxe",
+    "B24F0E5044975DE4E498E4949A8B85D7": "Hmph! You're a resourceful one. Now scram!",
+    "A0C635784B282CA2F8CEB4A69D546723": "Hold and Release to attach beam to surface",
+    "41D92EB44FF35FE3BF9D119BCFC15B7B": "Hold to project",
+    "C970E3F84876734231CB2380B6C98467": "Hold to project",
+    "DA865FFA41B789D5BBB775BE6122B2DA": "Hold to scan for suitable surfaces",
+    "4E2D753A45BD0DE6B91338A868C4EE82": "Holy Gun",
+    "A4EEA0994A47894991E031B148C7DDFD": "Holy Gun",
+    "728A3CFA4C013A24881DC3849D321415": "Holy Sword",
+    "DFFC8061460EEDD467DD87AFA17989B6": "Holy Sword",
+    "66633FC5473999C260CD3595BEF98BAB": "Honey, do you have something to shoot that thing above me?",
   }
 }
 ```
 
 Probably can be automated with scripting, but I do not know how to link level data and resources automatically, hash search doesn't find anything.
 
-Also not all items have names, e.g. `EnemySpawn1_C` (wooden grave) has no name, there's no "Wooden grave" string, only "Destroy Wooden Graves" and "You can now destroy wooden graves and prevent enemy respawning from these." (for the `BuySwordHoly2_C`, "Holy Sword").
+Also not all items have names, e.g. `EnemySpawn1_C` (wooden grave) has no name, there's no "Wooden grave" string, only "Destroy Wooden Graves" and "You can now destroy wooden graves and prevent enemy respawning from these." for the "Holy Sword". Repeated entries are probably for different kinds of weapons, e.g. there are two holy swords, `BuySwordHoly1_C` and `BuySwordHoly2_C`.
