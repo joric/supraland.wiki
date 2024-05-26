@@ -23,7 +23,7 @@ From the [UE documentation](https://allcorrectgames.com/insights/game-localizati
 
 _An FText object is then created for each UI text element. This isn’t just a string of text: it has a special structure that allows you to change cultures on the fly. When an FText object is created and the Localizable parameter is set to Yes (as it is by default), the text element is assigned a key that looks like this: «9567B129548DD2468752BA0F5». This key allows the text element to be identified during localization._
 
-Probably can be automated with scripting, some objects have text entries, e.g.
+Probably can be partially automated with scripting, some objects have text entries, e.g.
 
 ```json
   {
@@ -42,6 +42,8 @@ Has its own string table entry:
 ```json
 "ADAD6E46431FCFF06C3B429C195BAA88": "Spy glasses",
 ```
+
+But most of the upgrade items don't have a reference to a string table, it's not in the level data but somewhere else.
 
 Also not all items have names, e.g. `EnemySpawn1_C` (wooden grave) has no name, there's no "Wooden grave" string, only "Destroy Wooden Graves" and "You can now destroy wooden graves and prevent enemy respawning from these." for the "Holy Sword". Repeated entries are probably for different kinds of weapons, e.g. there are two holy swords, `BuySwordHoly1_C` and `BuySwordHoly2_C`.
 
