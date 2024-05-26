@@ -3,12 +3,15 @@ Before implementing a text search, we need a string table for the items. It is i
 ```json
 {
   "": {
-    "C3F51C364BA4EB24648FB2B32EDA3A04": " Coins",
-    "70B901A34062360AEBF53086AC1002DB": " I bought all this survival gear with that gold you gave me, and got into this rootin'-tootin' bunker! Where you been? ",
-    "1299C9DC495D01E453F5FCA64ED289B7": " Sorry, gate's locked. Under construction. Someone had to install a gold brick up there.",
-    "014D71CA46BC201A0CDDCB923CEB94E0": " Take this ability, it might help you unlock their secrets...",
-    "3FD346DF4E141DBABAF88CA82E0CAD70": " We're looking into it, sir. Mark my words!",
-    // ...
+    "0935FCD14D9DEF19E3E7A39450D416E9": "Destroy Stone Graves",
+    "D832A161437C949958F80AB1CB5E2482": "Destroy Wooden Graves",
+    "C3341A684DFA91BDF79F51AEC157F8E0": "Destroy the sea of skulls!",
+    "2DA0AF46457DD5CC7C392A9CA03DFB36": "Destroyed Spawn Points: ",
+    "D293A2F7472F57B0B2695392A566CBA9": "Detector",
+    "AD93C117489A6BE449CFF691E7362427": "Detects chests now in a radius of up to 100m",
+    "038A6BDF4DD5B505FEC60FB9C4DAC750": "Diamond Pickaxe",
+    "18C0A36A4706E277A164549699EE9946": "Diamond Pickaxe",
+  }
 }
 ```
 
