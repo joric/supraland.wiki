@@ -151,6 +151,10 @@ For now it seems that the only property reliably indicating legacy pad is `Allow
 
 Pipe teleports use `PipesystemNew_C` and `PipesystemNewDLC_C` classes.
 
+### Pipesystem_C
+
+Obsolete, used only in the first game, there's only one on the map.
+
 ### PipesystemNew_C
 
 Example (PipeCap11 and Secret_TeleportPipe1 are the ends of the pipe):
