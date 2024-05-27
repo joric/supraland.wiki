@@ -72,7 +72,7 @@ Has its own entry:
 "728A3CFA4C013A24881DC3849D321415": "Holy Sword",
 ```
 
-I still can't find messages like "You can now destroy wooden graves". Item names are in blueprints (mostly) as "SourceString" but I can't find any of the item descriptions, or the quest messages. Not sure what type of assets did I miss. Exported everything but I can't find this particular message. It is in localization but I can't find the source object. I exported everythin in FModel, and there are no matches. I guess those hashes are still in binary data somewere where it cannot be exported in json.
+I still can't find messages like "You can now destroy wooden graves". Item names are in blueprints (mostly) as "SourceString" but I can't find any of the item descriptions, and some of the quest messages (a few of them are in the level data). Not sure what type of assets did I miss. Exported everything but I can't find this particular message. It is in localization but I can't find the source object. I exported everythin in FModel, and there are no matches. I guess those hashes are still in binary data somewere where it cannot be exported in json.
 
 ## References
 
