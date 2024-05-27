@@ -192,6 +192,11 @@ Example (PipeCap11 and Secret_TeleportPipe1 are the ends of the pipe):
 Some pipes (e.g. "NODE_AddChildActorComponent-1_PipesystemNewDLC_C_CAT_3" do not have "other pipe")
 They are initialized in pipe system builders, `PipeSystemBuilder_C` (not supported yet).
 
+### PipeCap_C
+
+A pipe end that can be marked as activated in the save file. Unfortunately, not all pipes have PipeCap_C, some pipe systems depend on level geometry.
+I could not find a reliable link of a pipe system to a pipe cap except distance, so script just finds a cap nearest to the Pipesystem entity.
+
 ## Misc
 
 ### PlayerMapActor_C
