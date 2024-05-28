@@ -300,6 +300,22 @@ Has mulitple actions: `Actor`, `Actors`, `ActivateActors`, `Actor To Move`, `Mor
 
 There's an interesting mechanic regarding moving the things, actor is a special object, `MoveMesh_C` which itself has property `Actor To Move` with another actor, local transform property, and time. Some buttons do it directly with `Actor To Move`. Similarly with `Glowline_C` actor, it links to another class in its own `Actors To Enable/Disable` property, so there can be multiple levels of hierarchy and actions can be chained together.
 
+### QuestActivator_C
 
+May be tied to button or a box volume trigger, activates quests. Usually pretty short. Contains quest prompt. Example:
 
-
+```json
+  {
+    "Type": "QuestActivator_C",
+    "Name": "QuestActivator_2",
+    "Outer": "PersistentLevel",
+    "Properties": {
+      "QuestText": {
+        "Namespace": "",
+        "Key": "C9CC6F6C498B13F11B4FF9BA14723C76",
+        "SourceString": "Go to the king of Blue Ville!"
+      },
+      ]
+    }
+  },
+```
