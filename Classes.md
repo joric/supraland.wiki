@@ -149,7 +149,7 @@ For now it seems that the only property reliably indicating legacy pad is `Allow
 
 ## Pipes
 
-Pipe teleports use `PipesystemNew_C` and `PipesystemNewDLC_C` classes.
+Pipe teleports mostly use `PipesystemNew_C` and `PipesystemNewDLC_C` classes.
 
 ### Pipesystem_C
 
