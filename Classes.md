@@ -315,7 +315,6 @@ May be tied to button or a box volume trigger, activates quests. Usually pretty 
         "Key": "C9CC6F6C498B13F11B4FF9BA14723C76",
         "SourceString": "Go to the king of Blue Ville!"
       },
-      ]
     }
   },
 ```
