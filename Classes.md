@@ -296,9 +296,9 @@ PriceType | enum | EPriceType::NewEnumerator5 - scrap, EPriceType::NewEnumerator
 
 Has various subclasses, such as `SmallbuttonMultipleActors_C`, `Smallbutton_C`, `ButtonFloor_C`, `SmallbuttonQuickOnoff_C`, `SmallbuttonFlipFlop_C`, `SmallbuttonWhile_C`, `SmallbuttonOpenClose_C`, `SmallbuttonOnceMultipleActors_C`, `BigButton_C`, `PedestalButton_C`, `Smallbutton2_C`, `BallButton_C`, etc.
 
-Has properties specifying actors: `Actor`, `Actors`, `ActivateActors`, `Actor To Move`, `More Actors to Turn On`, `ActorsToActivate`, `Actors to Open`.
+Has mulitple actions: `Actor`, `Actors`, `ActivateActors`, `Actor To Move`, `More Actors to Turn On`, `ActorsToActivate`, `Actors to Open`.
 
-There's an interesting mechanic regarding moving the things, actor is a special object, `MoveMesh_C` which itself has property `Actor To Move` with another actor, local transform property and move time for that actor.
+There's an interesting mechanic regarding moving the things, actor is a special object, `MoveMesh_C` which itself has property `Actor To Move` with another actor, local transform property and move time for that actor. Some buttons do it directly with `Actor To Move`.
 
 Simularly with `Glowline_C` actor, it links to another class in its own `Actors To Enable/Disable` property, so there can be multiple levels of hierarchy.
 
