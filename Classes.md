@@ -153,7 +153,7 @@ Pipe teleports use `PipesystemNew_C` and `PipesystemNewDLC_C` classes.
 
 ### Pipesystem_C
 
-Obsolete, used only in the first game, there's only one on the map. Has multiple subclasses, such as `PipesystemNew_C` and `PipesystemNewDLC_C`.
+Has multiple subclasses, such as `PipesystemNew_C` and `PipesystemNewDLC_C`.
 
 Example (PipeCap11 and Secret_TeleportPipe1 are the ends of the pipe):
 
