@@ -304,6 +304,7 @@ Has properties specifying actors: 'Actor', 'Actors', 'ActivateActors', 'Actor To
 
 There's an interesting mechanic regarding moving the things, actor is a special object, `MoveMesh_C` which itself has property `Actor To Move` with another actor, local transform property and move time for that actor.
 
+Simularly with `Glowline_C` actor, it links to another class in its own `Actors To Enable/Disable` property, so there's two levels of hierarchy.
 
 
 
