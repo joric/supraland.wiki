@@ -198,10 +198,6 @@ A pipe end that can be marked as activated in the save file. Unfortunately, not 
 I could not find a reliable link of a pipe system to a pipe cap except distance, so script just finds a cap nearest to the Pipesystem entity
 within a small range.
 
-In SIU caps are often activated indirectly, e.g. for the first pipe in the pipe house, save file lists "BP_TriggerVolume_OpenA1Pipe" of BP_TriggerVolume_C in "ThingsToActivate". The trigger opens both caps in trigger actions ("openWhenPlayerEnters"). So to mark the pipe as available on the client we would have to add triggers to the map and access trigger actions.
-
-Looks like we hit UE4Parse limitation here, e.g. BP_TriggerVolume42_524 doesn't have any actions in UE4Parse but has invocation list in FModel. Looks like I'd have to move to FModel. Sadly those peeps didn't even bother to make a command line tool.
-
 ## Misc
 
 ### Relay_C
@@ -260,6 +256,7 @@ Here it is for all three games. I don't remember where I got data for the games 
 ### TriggerVolume_C
 
 Many of them, multi-purpose
+
 
 ### MinecraftBrick_C 
 
