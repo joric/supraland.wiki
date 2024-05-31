@@ -273,6 +273,10 @@ BrickType | enum | Brick type, EMinecraftBrickType::NewEnumeratorXX
 
 Vertical lifts
 
+### Anvil_C
+
+It looks like in SL all anvils are actually MetalBall_C with anvil model. probably late addition. in SIU it's Anvil_C.
+
 ### Chest_C
 
 Property | Type | Description
