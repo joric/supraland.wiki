@@ -198,7 +198,7 @@ A pipe end that can be marked as activated in the save file. Unfortunately, not 
 I could not find a reliable link of a pipe system to a pipe cap except distance, so script just finds a cap nearest to the Pipesystem entity
 within a small range.
 
-In SIU not the caps are activated, but rather "trigger volumes". E.g. for the first pipe in the pipe house, save file lists BP_TriggerVolume_OpenA1Pipe of BP_TriggerVolume_C in ThingsToActivate. The trigger opens both caps in trigger actions, namely "openWhenPlayerEnters" and keeps the open state forever, due to "ActivateOnce": true. So to mark the pipe as available on the client we would have to add triggers to the map and access trigger actions.
+In SIU caps are often activated indirectly, e.g. for the first pipe in the pipe house, save file lists "BP_TriggerVolume_OpenA1Pipe" of BP_TriggerVolume_C in "ThingsToActivate". The trigger opens both caps in trigger actions ("openWhenPlayerEnters"). So to mark the pipe as available on the client we would have to add triggers to the map and access trigger actions.
 
 ## Misc
 
