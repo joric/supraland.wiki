@@ -255,7 +255,7 @@ Here it is for all three games. I don't remember where I got data for the games 
 
 ### TriggerVolume_C
 
-Many of them, multi-purpose.
+Many of them, multi-purpose. Renamed to BP_TriggerVolume_C in SIU.
 
 In SIU caps are often activated indirectly, e.g. for the first pipe in the pipe house, save file lists "BP_TriggerVolume_OpenA1Pipe" of BP_TriggerVolume_C in "ThingsToActivate". The trigger opens both caps in trigger actions ("openWhenPlayerEnters"). So to mark the pipe as available on the client we would have to add triggers to the map and access trigger actions.
 
