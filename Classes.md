@@ -202,6 +202,10 @@ In SIU not the caps are activated, but rather "trigger volumes". E.g. for the fi
 
 ## Misc
 
+### Relay_C
+
+Can invoke actions indirectly using "ActorsToOpenOnOpen". E.g. "ValveSlot_2" in SIU lists "Relay_OpenFastTravelSecretLavaAreaToBeamTutorial" in actors, then this relay opens a couple of pipe caps.
+
 ### PlayerMapActor_C
 
 Since SIU, there are MapWorld* nodes to store world size. It's used to scale the interactive map.
