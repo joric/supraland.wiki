@@ -59,6 +59,7 @@ I've added "Translation" node support to load player position from SIU, it uses 
 
 * https://github.com/joric/supraland
 * https://github.com/MinshuG/pyUE4Parse
-* https://github.com/MinshuG/pyUE4Parse/issues/9 about outer nodes
-* https://github.com/MinshuG/pyUE4Parse/issues/20 about python 3.12
+* https://github.com/MinshuG/pyUE4Parse/issues/9 outer nodes
+* https://github.com/MinshuG/pyUE4Parse/issues/20 python 3.12
+* https://github.com/MinshuG/pyUE4Parse/issues/22 InvocationList
 * https://github.com/joric/viva-games
