@@ -10,7 +10,7 @@ Current version is pyUE4Parse commit `90e309b`.
 
 UE4Parse fork is currently syncronized to `90e309b`, there may be breaking changes in the original.
 
-* Install UE4Parse module fork: `pip install UE4Parse[tex]@git+https://github.com/joric/pyUE4Parse.git`
+* Install my UE4Parse fork: `pip install UE4Parse[tex]@git+https://github.com/joric/pyUE4Parse.git`
 * Or the original `pip install UE4Parse[tex]@git+https://github.com/MinshuG/pyUE4Parse.git@90e309b`
 * Install dependencies: `pip install mathutils aes`
 * Run `run.cmd`, follow onscreen instructions.
