@@ -51,6 +51,8 @@ Supraland Crash doesn't have a map in resources so it was captured in the game e
 and then upscaled to 8192x8192. It's probably possible to upscale other maps as well, say to 32768x32768 (4x) with something
 like [Upscayl](https://upscayl.github.io) but it's quite slow and the size will be 16x (~256 megs for 3 maps).
 
+Unfortunately, you can't host resources in LFS for the interactive maps, because LFS files don't show up in GitHub Pages at all.
+
 ### UE4Reader.js
 
 * https://github.com/joric/supraland/blob/main/js/lib/UE4Reader.js
