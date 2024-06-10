@@ -23,7 +23,7 @@ This project uses portions of code and data files from [Supra Community](https:/
 * https://supragamescommunity.github.io/map-sl (Supraland)
 * https://supragamescommunity.github.io/map-slc (Supraland Crash)
 * https://supragamescommunity.github.io/map-siu (Supraland Six Inches Under)
-* https://supragamescommunity.github.io/maps/ (All maps combined)
+* https://supragamescommunity.github.io/maps (All maps combined)
 
 ### References
 
