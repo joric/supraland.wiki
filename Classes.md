@@ -194,9 +194,7 @@ They are initialized in pipe system builders, `PipeSystemBuilder_C` (not support
 
 ### PipeCap_C
 
-A pipe end that can be marked as activated in the save file. Unfortunately, not all pipes have PipeCap_C, some pipe systems depend on level geometry.
-I could not find a reliable link of a pipe system to a pipe cap except distance, so script just finds a cap nearest to the Pipesystem entity
-within a small range.
+A pipe end that can be marked as activated in the save file. Not all pipes have PipeCap_C, some pipes are permanently open and don't have PipeCap_C at all, some depend on level geometry. I could not find a reliable link of a pipe system to a pipe cap except distance, so script just finds a cap nearest to the Pipesystem entity within a small range.
 
 ## Misc
 
