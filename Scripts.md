@@ -60,7 +60,7 @@ Unfortunately, you can't put images in LFS for the interactive maps, because LFS
 Parses UE4 save file format (GVAS). Originaly by LewisPattJr (see [5c2daddbf](https://github.com/SupraGamesCommunity/map-sl/commit/5c2daddbf)).
 I've added "Translation" node support to load player position from SIU, it uses compound "Translation" node instead of "Vector" (since 1.2.3349 there's also a Scale3D component). There are other js GVAS readers (e.g. [UESaveTool](https://github.com/ch1pset/UESaveTool)), but they don't seem compatible with the Supraland saves.
 
-There's no "found" state in the game originally. Maybe it's worth to use 3 categories as in save file without dumbing it down to "found": "ThingsToRemove", "ThingsToActivate", and "ThingsToOpenForever". E.g. items in stores may be removed at start of the game, when player didn't even touch them. The most obvious example are volcano spawners ("EnemySpawn3_C"), they are activated the first time they open, in the "ThingsToActivate" list, but then, when the player stomps on them and destroys them, they're added to the "ThingsToOpenForever" list.
+There's no "found" state in the game originally. Maybe it's worth to use 3 categories as in save file without dumbing it down to "found": "ThingsToRemove", "ThingsToActivate", and "ThingsToOpenForever". E.g. items in stores may be removed at start of the game, when player didn't even touch them. The most obvious example are volcano spawners ("EnemySpawn3_C"), see [[Classes]] for details.
 
 ## References
 
