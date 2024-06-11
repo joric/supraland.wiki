@@ -328,3 +328,7 @@ May be tied to button or a box volume trigger, activates quests. Usually pretty 
     }
   },
 ```
+
+### EnemySpawn*_C
+
+Enemy spawners, EnemySpawn1_C, EnemySpawn2_C and EnemySpawn3_C are wooden, stone and volcano accordingly. There's an issue with them when we mark it found, e.g. volcano spawners ("EnemySpawn3_C") are activated the first time they open, in the "ThingsToActivate" list, but then, when the player stomps on them and destroys them, they're added to the "ThingsToOpenForever" list.
