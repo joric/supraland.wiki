@@ -94,7 +94,7 @@ hex(CityHash64('Holy Sword'))
 '0x27a21381d716238e'
 ```
 
-But it should not be that complicated (or needed). String hashes are never the same even the strings are the same so there's some kind of deduplication.
+But it should not be that complicated (or needed). String hashes are never the same even the strings are the same so there's some kind of deduplication added on top of the existing hash so it's not guaranteed to match UE localization table.
 
 ### Issues
 
