@@ -72,7 +72,34 @@ Has its own entry:
 "728A3CFA4C013A24881DC3849D321415": "Holy Sword",
 ```
 
+### Hash
+
+According to UE source ([TextKey.cpp](https://github.com/EpicGames/UnrealEngine/blob/release/Engine/Source/Runtime/Core/Private/Internationalization/TextKey.cpp#L358)) it's [Google's CityHash64](https://github.com/google/cityhash):
+
+```cpp
+uint32 HashString(const FTCHARToUTF16& InStr)
+{
+	const uint64 StrHash = CityHash64((const char*)InStr.Get(), InStr.Length() * sizeof(UTF16CHAR));
+	return GetTypeHash(StrHash);
+}
+```
+
+I coundn't find a match with Python's `cityhash` module:
+
+```python
+pip install cityhash
+python
+from cityhash import *
+hex(CityHash64('Holy Sword'))
+'0x27a21381d716238e'
+```
+
+But it should not be that complicated (or needed). String hashes are never the same even the strings are the same so there's some kind of deduplication.
+
+### Issues
+
 Item names are in blueprints (mostly) as "SourceString" but I can't find any of the item descriptions, and some of the quest messages (a few of them are in the level data). I still can't find messages like "You can now destroy wooden graves", I just can't find this particular message anywhere aside from the localization data, either by hash or by string, I exported everything in FModel, and there are no matches. I guess those hashes are still in binary data somewere where it cannot be exported in json. Not sure what type of assets did I miss.
+
 
 ## References
 
