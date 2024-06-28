@@ -84,7 +84,7 @@ uint32 HashString(const FTCHARToUTF16& InStr)
 }
 ```
 
-I coundn't find a match with Python's `cityhash` module:
+I coundn't find a match with Python's `cityhash` module right away:
 
 ```python
 pip install cityhash
