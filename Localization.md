@@ -84,7 +84,7 @@ uint32 HashString(const FTCHARToUTF16& InStr)
 }
 ```
 
-I coundn't find a match with Python's `cityhash` module right away:
+I coundn't find a match with Python's `cityhash` module right away, and the actual hash is longer:
 
 ```python
 pip install cityhash
@@ -94,7 +94,7 @@ hex(CityHash64('Holy Sword'))
 '0x27a21381d716238e'
 ```
 
-But it should not be that complicated (or needed). String hashes are never the same even the strings are the same so there's some kind of deduplication added on top of the existing hash so it's not guaranteed to match UE localization table.
+But it's not supposed to match, because those string hashes are never the same for the same strings so there's some kind of deduplication added on top of the existing hash, it's not guaranteed to match UE localization table.
 
 ### Issues
 
