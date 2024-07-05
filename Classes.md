@@ -196,6 +196,8 @@ They are initialized in pipe system builders, `PipeSystemBuilder_C` (not support
 
 A pipe end that can be marked as activated in the save file. Not all pipes have PipeCap_C, some pipes are permanently open and don't have PipeCap_C at all, some depend on level geometry. I could not find a reliable link of a pipe system to a pipe cap except distance, so script just finds a cap nearest to the Pipesystem entity within a small range.
 
+The load saved game is fairly broken for pipes, particularly in SIU. Turns out found status is entirely based on the Pipecaps, as one might expect, which works fine for SLC/SL but for SIU the pipecaps aren't added to the "ThingsTo" lists. However, they are added to the ActorSavedData (and ActorSavedDataStructs) so it's possible to write a regexp which explicitly searches for the set of them, bit of a hack but it works.
+
 ## Misc
 
 ### Relay_C
