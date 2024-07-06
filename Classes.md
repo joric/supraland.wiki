@@ -277,6 +277,11 @@ Vertical lifts
 
 It looks like in SL all anvils are actually MetalBall_C with anvil model. Probably late addition. In SIU it's Anvil_C.
 
+### RingRusty_C
+
+Some RustyRing_C objects are pickaxes in SL. Specifically RustyRing10 - 16. Rather like some MetalBall_C are Anvils.
+Probably can be distinguished by checking the internal mesh name.
+
 ### Chest_C
 
 Property | Type | Description
