@@ -363,3 +363,7 @@ if(o.name && propertyMap[o.name]){
   Settings.map.markedItems[propertyMap[o.name]] = true;
 }
 ```
+
+### Door*_C
+
+Various doors, where applicable. Usually triggered via actor links. Some doors are not individual classes but rather StaticMeshActor (e.g. "BlueGlassDoor6" in SIU), there are thousands of StaticMeshActors so the actual doors only can be identified by meshes or by actor relations.
