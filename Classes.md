@@ -348,7 +348,6 @@ Only found in SL. Spawns things that are related to the player properties (proba
 * Juicer3 (green) spawns virtual _BuyHealth+10_C, that sets PlayerDrankHealthPlusJuice (handles TriggerAfterHealthPlus)
 * Juicer_286 (yellow) spawns BP_A3_StrengthQuest_C, that sets PlayerStrong (handles TriggerAfterStrong)
 
-Neither BP_DoubleHealthLoot_C nor BP_A3_StrengthQuest_C get into the save file so we can't use those.
 But we can mark juicers accordingly using related properties (sections) in the save file. Example code:
 
 ```js
@@ -363,3 +362,5 @@ if(o.name && propertyMap[o.name]){
   Settings.map.markedItems[propertyMap[o.name]] = true;
 }
 ```
+
+Neither BP_DoubleHealthLoot_C nor BP_A3_StrengthQuest_C get into the save file so we can't use those directly.
