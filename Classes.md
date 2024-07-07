@@ -357,7 +357,7 @@ const propertyMap = {
   PlayerStrong: "Map:Juicer_286"
 }
 
-// when marking sections
+// when marking items from sections
 if(o.name && propertyMap[o.name]){
   Settings.map.markedItems[propertyMap[o.name]] = true;
 }
