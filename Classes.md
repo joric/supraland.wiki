@@ -342,7 +342,7 @@ Enemy spawners, EnemySpawn1_C, EnemySpawn2_C and EnemySpawn3_C are wooden, stone
 
 ### Juicer_C
 
-Only found in SL. Spawns things that are marked in the save file (there's no direct dependency, it's in the Juicer blueprints).
+Only found in SL. Spawns some things, marks some properties in the save file (it's in the Juicer blueprints).
 
 * Juicer2 (red) spawns BP_DoubleHealthLoot_C (handles TriggerAfterDoubleHealth, marks PlayerDoubleHealth)
 * Juicer3 (green) spawns _BuyHealth+10_C (handles TriggerAfterHealthPlus, marks PlayerDrankHealthPlusJuice)
