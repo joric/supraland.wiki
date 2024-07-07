@@ -348,7 +348,7 @@ Only found in SL. Spawns things that are linked to the properties in the save fi
 * Juicer3 (green) spawns virtual _BuyHealth+10_C, that sets PlayerDrankHealthPlusJuice (handles TriggerAfterHealthPlus)
 * Juicer_286 (yellow) spawns BP_A3_StrengthQuest_C, that sets PlayerStrong (handles TriggerAfterStrong)
 
-We can mark juicers accordingly using those properties in the save file. Example code:
+We can mark juicers accordingly using those properties (sections) in the save file. Example code:
 
 ```js
 const propertyMap = {
