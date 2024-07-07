@@ -319,7 +319,7 @@ There's an interesting mechanic regarding moving the things, actor is a special 
 
 ### QuestActivator_C
 
-May be tied to button or a box volume trigger, activates quests. Usually pretty short. Contains quest prompt. Example:
+May be tied to button or a box volume trigger, activates quests. Contains quest prompt. Example:
 
 ```json
   {
