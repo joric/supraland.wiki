@@ -339,3 +339,26 @@ May be tied to button or a box volume trigger, activates quests. Usually pretty 
 ### EnemySpawn*_C
 
 Enemy spawners, EnemySpawn1_C, EnemySpawn2_C and EnemySpawn3_C are wooden, stone and volcano accordingly. There's an issue with them when we mark it found, e.g. volcano spawners ("EnemySpawn3_C") are activated the first time they open, in the "ThingsToActivate" list, but then, when the player stomps on them and destroys them, they're added to the "ThingsToOpenForever" list, so it's absolutely required to check what list they are in.
+
+### Juicer_C
+
+Only found in SL. Spawns things that are marked in the save file (there's no direct dependency, it's in the Juicer blueprints).
+
+* Juicer2 (red) spawns BP_DoubleHealthLoot_C (handles TriggerAfterDoubleHealth, marks PlayerDoubleHealth)
+* Juicer3 (green) spawns _BuyHealth+10_C (handles TriggerAfterHealthPlus, marks PlayerDrankHealthPlusJuice)
+* Juicer_286 (yellow) spawns BP_A3_StrengthQuest_C (handles TriggerAfterStrong, marks PlayerStrong)
+
+We can mark juicers accordingly using those marked properties in the save file. Example code
+
+```js
+const propertyMap = {
+  PlayerDoubleHealth: "Map:Juicer2", 
+  PlayerDrankHealthPlusJuice: "Map:Juicer3", 
+  PlayerStrong: "Map:Juicer_286"
+}
+
+// when marking sections
+if(o.name && propertyMap[o.name]){
+  Settings.map.markedItems[propertyMap[o.name]] = true;
+}
+```
