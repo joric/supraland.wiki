@@ -342,7 +342,7 @@ Enemy spawners, EnemySpawn1_C, EnemySpawn2_C and EnemySpawn3_C are wooden, stone
 
 ### Juicer_C
 
-Only found in SL. Spawns some things that set properties in the save file (not in the Map/Blueprints, should be in the game saving code).
+Only found in SL. Spawns some things that set properties in the save file (it's not in the Map/blueprints).
 
 * Juicer2 (red) spawns BP_DoubleHealthLoot_C, that sets PlayerDoubleHealth (handles TriggerAfterDoubleHealth)
 * Juicer3 (green) spawns virtual _BuyHealth+10_C, that sets PlayerDrankHealthPlusJuice (handles TriggerAfterHealthPlus)
