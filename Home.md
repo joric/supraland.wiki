@@ -3,6 +3,7 @@ Welcome to the Joric's Supraland wiki!
 * Interactive map: https://joric.github.io/supraland (features 3 games)
 * GitHub project: https://github.com/joric/supraland
 * **New!** Experimental 3d map: https://joric.github.io/supraland/3d
+* Moving to https://github.com/joric/maps/wiki
 
 ### Disclaimer
 
@@ -31,4 +32,3 @@ This project uses portions of code and data files from [Supra Community](https:/
 * https://github.com/supragamescommunity
 * http://www.david-m.org
 * https://www.reddit.com/r/supraland/comments/1duxaqd/jorics_supraland_3d_interactive_map/
-* https://github.com/joric/maps/wiki
