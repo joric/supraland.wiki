@@ -3,7 +3,7 @@ Welcome to the Joric's Supraland wiki!
 * **New!** Experimental 3d map: https://joric.github.io/supraland/3d
 * Interactive map: https://joric.github.io/supraland 
 * GitHub project: https://github.com/joric/supraland
-* Moving to https://github.com/joric/maps/wiki
+* Fallout London: https://github.com/joric/maps/wiki/Fallout-London
 
 ### Disclaimer
 
