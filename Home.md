@@ -5,6 +5,8 @@ Welcome to the Joric's Supraland wiki!
 * GitHub project: https://github.com/joric/supraland
 * Fallout London: https://github.com/joric/maps/wiki/Fallout-London
 
+Articles in reading order: [[Scripts]], [[Classes]], [[Localization]].
+
 ### Disclaimer
 
 This project uses portions of code and data files from [Supra Community](https://github.com/supragamescommunity) (most of the media content is copyrighted by [David Münnich](http://www.david-m.org/)). I've developed [[scripts]] to import data from the original game and fixed some bugs. I don't mind if my work is reused by the community or anyone else, so everything was placed into public domain. The name [Joric's Supraland](https://github.com/joric/supraland) is merely to avoid confusion between different projects. I don't mind helping, I just don't have the time for the community work.
