@@ -3,7 +3,11 @@ Welcome to the Joric's Supraland wiki!
 * **New!** Experimental 3d map: https://joric.github.io/supraland/3d
 * Interactive map: https://joric.github.io/supraland 
 * GitHub project: https://github.com/joric/supraland
+
+Other maps:
+
 * Fallout London: https://github.com/joric/maps/wiki/Fallout-London
+* Stalker 2: https://github.com/joric/maps/wiki/Stalker-2
 
 Articles in reading order: [[Scripts]], [[Classes]], [[Localization]].
 
