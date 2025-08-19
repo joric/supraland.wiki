@@ -8,6 +8,7 @@ Other maps:
 
 * Fallout London: https://github.com/joric/maps/wiki/Fallout-London
 * Stalker 2: https://github.com/joric/maps/wiki/Stalker-2
+* Supraworld: https://joric.github.io/supraworld/
 
 Articles in reading order: [[Scripts]], [[Classes]], [[Localization]].
 
